@@ -741,5 +741,20 @@
       "Kühlbrandt, W. (2014). The Resolution Revolution. *Science*, 343(6178), 1443-1444. [https://doi.org/10.1126/science.1251652](https://doi.org/10.1126/science.1251652)",
       "Henderson, R. (1995). The potential and limitations of neutrons, electrons and X-rays for atomic resolution microscopy of unstained biological molecules. *Quarterly Reviews of Biophysics*, 28(2), 171-193. [https://doi.org/10.1017/s003358350000305x](https://doi.org/10.1017/s003358350000305x)"
     ]
+  },
+  {
+    "work_id": "ep51-seismic-tomography-mantle-plume-earth-interior",
+    "episode_num": 51,
+    "faculty": "理学部・地球惑星物理学科 ／ 地震研究所（地球内部ダイナミクス・計算地震学研究室）",
+    "theme": "世界中の地震計波形記録から地球内部の3次元速度構造を再構築する地震波トモグラフィーと、核マントル境界から立ち昇るマントルプルームの物理",
+    "episode_title": "地震の波が照らす地球の深奥――地震波トモグラフィーとマントルプルーム",
+    "posted_at": "2026-11-29T10:35:57.807822+09:00",
+    "file_path": "content/2026-10-15_ep51_seismic_tomography_mantle_plume_earth_interior.md",
+    "status": "publish",
+    "references": [
+      "Dziewonski, A. M., Woodhouse, J. H. (1987). Global Images of the Earth's Interior. *Science*, 236(4797), 37-48. [https://doi.org/10.1126/science.236.4797.37](https://doi.org/10.1126/science.236.4797.37)",
+      "Ritsema, J., van Heijst, H. (2000). New seismic model of the upper mantle beneath Africa. *Geology*, 28(1), 63. [https://doi.org/10.1130/0091-7613(2000)28<63:nsmotu>2.0.co;2](https://doi.org/10.1130/0091-7613(2000)",
+      "Tromp, J., Tape, C., Liu, Q. (2004). Seismic tomography, adjoint methods, time reversal and banana-doughnut kernels. *Geophysical Journal International*, 160(1), 195-216. [https://doi.org/10.1111/j.1365-246x.2004.02453.x](https://doi.org/10.1111/j.1365-246x.2004.02453.x)"
+    ]
   }
 ]

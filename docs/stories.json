@@ -1810,5 +1810,17 @@
     "url": "stories/ep146-quantum-lidar-spatial-temporal-interferometry-navigation.html",
     "image": "assets/images/ep146-quantum-lidar-spatial-temporal-interferometry-navigation.png",
     "char_count": 7725
+  },
+  {
+    "no": 152,
+    "work_id": "ep147-topological-photonics-laser-cavity",
+    "title": "光が回り込む円環――トポロジカルフォトニクスと「知る歓び」の美学",
+    "faculty": "情報工学科・応用物理学研究室",
+    "field": "情報学・AI",
+    "theme": "「光の経路」を幾何学的な形状で制御する新しいレーザー技術。閉じたループ構造を持つ環状レーザ空腔において、内部物質が存在せずとも光子が回り続ける『ホログラフィック・モード（Holographic Mode）」の実現と、文化祭出展バトルでの他校との競演を描く。",
+    "has_image": true,
+    "url": "stories/ep147-topological-photonics-laser-cavity.html",
+    "image": "assets/images/ep147-topological-photonics-laser-cavity.png",
+    "char_count": 7142
   }
 ]

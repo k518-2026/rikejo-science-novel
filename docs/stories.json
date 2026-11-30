@@ -1834,5 +1834,17 @@
     "url": "stories/ep148-coulomb-blockade-quantum-dot-qpc-sensor-nanofluidics.html",
     "image": "assets/images/ep148-coulomb-blockade-quantum-dot-qpc-sensor-nanofluidics.png",
     "char_count": 6508
+  },
+  {
+    "no": 154,
+    "work_id": "ep149-crystal-liquid-crystals-nematic-order-spatial-dynamics",
+    "title": "無秩序な液体の中に隠された幾何学の美――液晶のネマチック構造と空間ダイナミクス",
+    "faculty": "物理・化学系教員（素材科学専攻）",
+    "field": "物理学・宇宙・光学",
+    "theme": "液晶分子配向・屈折率異方性・光散乱理論（ブラッグ回折）を用いた新しい光学デバイスの開発。",
+    "has_image": true,
+    "url": "stories/ep149-crystal-liquid-crystals-nematic-order-spatial-dynamics.html",
+    "image": "assets/images/ep149-crystal-liquid-crystals-nematic-order-spatial-dynamics.png",
+    "char_count": 6253
   }
 ]

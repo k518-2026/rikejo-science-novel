@@ -1,0 +1,29 @@
+{
+  "work_no": 6,
+  "work_id": "ep06-quantum-cryptography-math-informatics",
+  "work_title": "アリスとボブの絶対に盗み見られない手紙",
+  "hook_title": "盗み見られない秘密の手紙",
+  "faculty": "情報科学部・数理情報科学科 ／ 理学部・物理学科（量子情報・暗号理論研究室）",
+  "field_cat": "数学・数理科学",
+  "science_theme": "数理暗号理論（公開鍵暗号の数学）と量子情報科学（量子もつれ・BB84量子鍵配送プロトコル）",
+  "blog_name": "かがくっておもしろい",
+  "blog_url": "https://okscience2026.blogspot.com/",
+  "youtube_title": "【量子暗号】素数と光の粒が守るネットの秘密 #Shorts #科学",
+  "youtube_description": "インターネットの安全を守る「RSA暗号」と、未来を拓く「量子鍵配送」。数学と物理が融合する最先端の科学を、物語と共に体験しましょう。詳細はブログ「かがくっておもしろい」で！\nhttps://okscience2026.blogspot.com/",
+  "video_id": "502e2a1cc6db3d9d",
+  "duration_sec": 48.9,
+  "scenes_count": 4,
+  "file_size": 11195659,
+  "voice": "ja-JP-NanamiNeural",
+  "with_bgm": true,
+  "with_se": true,
+  "has_thumbnail": true,
+  "archived_at": "2026-11-30 23:42:55",
+  "github_url": "https://github.com/k518-2026/rikejo-science-novel/tree/main/shorts/ep06-quantum-cryptography-math-informatics",
+  "files": {
+    "video": "shorts/ep06-quantum-cryptography-math-informatics/video.mp4",
+    "thumbnail": "shorts/ep06-quantum-cryptography-math-informatics/thumbnail.jpg",
+    "description": "shorts/ep06-quantum-cryptography-math-informatics/description.txt",
+    "metadata": "shorts/ep06-quantum-cryptography-math-informatics/metadata.json"
+  }
+}

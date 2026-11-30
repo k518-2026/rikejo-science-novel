@@ -1,0 +1,29 @@
+{
+  "work_no": 7,
+  "work_id": "ep07-exoplanet-jwst-science-teacher",
+  "work_title": "百光年先の夕焼けをプリズムで読む方法",
+  "hook_title": "宇宙の秘密を読み解く「魔法」",
+  "faculty": "理学部・地球惑星物理学科 ／ 教育学部・理科教育コース（天文宇宙・分光観測研究室）",
+  "field_cat": "物理学・宇宙・光学",
+  "science_theme": "系外惑星の大気透過分光観測（JWST）・フーリエ解析と、宇宙の感動を伝える理科教員への道",
+  "blog_name": "かがくっておもしろい",
+  "blog_url": "https://okscience2026.blogspot.com/",
+  "youtube_title": "【感動】百光年先の惑星をどうやって調べるの？JWSTとフーリエ解析のロマン #Shorts #理系女子",
+  "youtube_description": "宇宙の果てにある惑星に「海」や「空」があることを、私たちはどうやって知るのか？ジェイムズ・ウェッブ宇宙望遠鏡（JWST）と、数学という「翻訳機」が紡ぐ最先端の物語。理学部・地球惑星物理学科の研究室から、科学の美しさを紐解きます。\n\n「かがくっておもしろい」\nhttps://okscience2026.blogspot.com/",
+  "video_id": "186bc5188bec13d1",
+  "duration_sec": 58.5,
+  "scenes_count": 4,
+  "file_size": 12240160,
+  "voice": "ja-JP-NanamiNeural",
+  "with_bgm": true,
+  "with_se": true,
+  "has_thumbnail": true,
+  "archived_at": "2026-11-30 23:53:27",
+  "github_url": "https://github.com/k518-2026/rikejo-science-novel/tree/main/shorts/ep07-exoplanet-jwst-science-teacher",
+  "files": {
+    "video": "shorts/ep07-exoplanet-jwst-science-teacher/video.mp4",
+    "thumbnail": "shorts/ep07-exoplanet-jwst-science-teacher/thumbnail.jpg",
+    "description": "shorts/ep07-exoplanet-jwst-science-teacher/description.txt",
+    "metadata": "shorts/ep07-exoplanet-jwst-science-teacher/metadata.json"
+  }
+}

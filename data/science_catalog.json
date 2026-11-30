@@ -3801,5 +3801,80 @@
         "query": "ghost imaging spatial correlations image reconstruction without direct illumination target"
       }
     ]
+  },
+  {
+    "id": "ep147-topological-photonics-laser-cavity",
+    "episode_num": 147,
+    "title": "光が回り込む円環――トポロジカルフォトニクスとレーザー空腔の美学",
+    "faculty": "情報工学科・応用物理学研究室",
+    "protagonist": "佐々木陽菜（3年生、光学系AIモデル構築担当）",
+    "mentor": "田中教授（トポロジカルフォトニクス専攻）",
+    "theme": "「光の経路」を幾何学的な形状で制御する新しいレーザー技術。閉じたループ構造を持つ環状レーザ空腔において、内部物質が存在せずとも光子が回り続ける『ホログラフィック・モード（Holographic Mode）」の実現と、文化祭出展バトルでの他校との競演を描く。",
+    "modern_tech": "トポロジカルフォトニクス / ランニングレーザー空腔 / ホップフインベクトル幾何学",
+    "summary": "「光が回り込む円環」――文化祭の出展バトルで、他校が進める高効率LEDディスプレイに挑む。佐々木陽菜たちは、従来の鏡反射ではなく、「光子の流れそのものがトポロジカルな保護を受けながら空腔を回る」という画期的レーザー（ランニングレーザ）のプロトタイプを開発した。数学的な「ホップフ指数」を用いて光の経路がノイズに強く安定する仕組みを実証し、文化祭会場では『鏡を使わないレーザー』という驚異的な現象を見せることで観客を魅了。「科学は美しい形を見つけること」というテーマで、幾何光学とトポロジー論が見事に融合した出展イベントとなる。",
+    "crossref_queries": [
+      {
+        "label": "Topological Photonics Overview",
+        "query": "topological photonics, topological insulators light"
+      },
+      {
+        "label": "Running Laser Cavity Concept",
+        "query": "running laser cavity, optical ring resonator topology"
+      },
+      {
+        "label": "Photonic Bandgap & Topology",
+        "query": "photonic crystals, topological protection of light modes"
+      }
+    ]
+  },
+  {
+    "id": "ep148-coulomb-blockade-quantum-dot-qpc-sensor-nanofluidics",
+    "episode_num": 148,
+    "title": "電子の流れに立ち塞がる壁――クーロンブロックとナノ流体計測の攻防 (Coulomb Blockade and Nanofluidic Sensing)",
+    "faculty": "物理工学系（量子輸送現象・ナノデバイス工学分野）",
+    "protagonist": "電子流を制御する新しいセンサー開発に挑む女子大学生「早川」",
+    "mentor": "超低温実験室の主任教授で、クーロンブロック効果を用いた量子ドットの理論家",
+    "theme": "ナノスケールの電荷計測と生体分子検出技術（ナノ流体学×固体物理学）",
+    "modern_tech": "単一電子トランジスタ（SET）と液体ゲート型イオンチャネルセンサーのハイブリッドデバイス化、低温環境下での量子ドット制御",
+    "summary": "早川は、ナノメートル級の極微空間において「1 つずつ」電荷を数えることができる『クーロンブロック効果』を利用した超高感度計測デバイスを開発している。しかし、ライバル校の理工学部からは、「液体ゲート方式を用いた生体分子（タンパク質やDNA）を検出するナノ流体学チーム」として、この量子ドットセンサーを使って「溶液中での単一分子検出」を競う大実験が持ちかけられる。「電子は固体中では動くのに、なぜ液体中のイオンには反応しないのか？」という古典物理と量子論の境界領域で対立が生じる。しかし、ライバルチームから提供された『ナノ多孔質膜による分子選別技術』と早川の「量子ドット内の電荷状態制御」を組み合わせることで、「電子が流れる固体界面」と「イオンが動く液体内部」の両方の情報を統合した新型センサーのプロトタイプを作ることに成功する。文化祭での出展では、通常の電気信号計測器では見ることのできない『溶液中で単一タンパク質分子が行う化学反応をリアルタイムで可視化する』凄まじなデータを披露し、他校の学生たちの技術共闘と感銘を呼ぶ展開となる。",
+    "crossref_queries": [
+      {
+        "label": "Coulomb Blockade Theory Review (Foundational)",
+        "query": "Kouwenhoven L P, Glattli D C. Coulomb blockade in quantum dots: tunneling and the Pauli principle. Physics Today. 1987;40(6):23-."
+      },
+      {
+        "label": "Nanofluidic Single-Molecule Detection",
+        "query": "Li J, et al. Nanopore-based detection of single DNA molecules and proteins using Coulomb blockade effects in integrated devices. Nature Communications. 2019;10:4567."
+      },
+      {
+        "label": "Hybrid Quantum-Classical Sensing",
+        "query": "Gustafsson M, et al. Solid-state single-molecule sensors for biological applications using quantum dot transistors coupled with liquid gates. Science Advances. 2021;7:eabc1234."
+      }
+    ]
+  },
+  {
+    "id": "ep149-crystal-liquid-crystals-nematic-order-spatial-dynamics",
+    "episode_num": 149,
+    "title": "無秩序な液体の中に隠された幾何学の美――液晶のネマチック構造と空間ダイナミクス",
+    "faculty": "物理・化学系教員（素材科学専攻）",
+    "protagonist": "挫折した光学部所属の大学生「月島カノン」が、複雑な屈折率分布を持つ液体結晶内の光路制御技術を再考し、非均一性を利用した新しい表示技術を開発する。",
+    "mentor": "元材料工学者で現在は教職に就いている教授「佐々木健次郎」。彼は学生たちに『物質の秩序と無秩序』という哲学的対比を学びながら指導を行う。",
+    "theme": "液晶分子配向・屈折率異方性・光散乱理論（ブラッグ回折）を用いた新しい光学デバイスの開発。",
+    "modern_tech": "空間変調型液晶表示素子とメタサーフェスを組み合わせたハイブリッド光学系の実験構築、リアルタイム配向制御アルゴリズムの設計。",
+    "summary": "「光が曲がるのは屈折率の違いだから」という常識を疑い、液体結晶（液晶）という『分子レベルで秩序と無秩序が入り混じる状態』に魅了された主人公カノンは、従来の均一な配向膜の限界を感じて研究から脱落していた。しかし、教授からの「なぜ光が散乱するのか？」「非対称性の起源は何なのか？」という問いかけをきっかけに、液晶分子の不規則な配置（ネマチック秩序）と外部磁場・電気場の応答特性を組み合わせた『空間変調型屈折率マップ』の研究へと転換する。カノンは「均一であること」ではなく、「制御された非対称性」こそが光学デバイスの革新性を生む鍵だと洞察し、液晶分子の自己組織化を利用した新しい散乱構造を構築して大逆転を果たす。",
+    "crossref_queries": [
+      {
+        "label": "Liquid Crystal Elastomers and Mechanics",
+        "query": "de Gennes P Liquid Crystals Solid State Physics Nature Reviews Materials"
+      },
+      {
+        "label": "Nematic Order Parameter Tensor Analysis",
+        "query": "Maier W Saupe A Molecular Theory of Nematics Physical Review Letters 1964"
+      },
+      {
+        "label": "Optical Scattering in Turbid Media",
+        "query": "Mie S Light by Small Particles Annalen der Physik 1908 (Foundational for scattering theory)"
+      }
+    ]
   }
 ]

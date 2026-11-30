@@ -756,5 +756,20 @@
       "Ritsema, J., van Heijst, H. (2000). New seismic model of the upper mantle beneath Africa. *Geology*, 28(1), 63. [https://doi.org/10.1130/0091-7613(2000)28<63:nsmotu>2.0.co;2](https://doi.org/10.1130/0091-7613(2000)",
       "Tromp, J., Tape, C., Liu, Q. (2004). Seismic tomography, adjoint methods, time reversal and banana-doughnut kernels. *Geophysical Journal International*, 160(1), 195-216. [https://doi.org/10.1111/j.1365-246x.2004.02453.x](https://doi.org/10.1111/j.1365-246x.2004.02453.x)"
     ]
+  },
+  {
+    "work_id": "ep52-soliton-waves-kdv-equation-nonlinear-physics",
+    "episode_num": 52,
+    "faculty": "理学部・数学科 ／ 工学部・物理工学科（非線形波動・数理物理学研究室）",
+    "theme": "衝突しても形を崩さず進み続ける孤立波「ソリトン」の発見とKdV方程式（非線形効果と分散の調和）、完全可積分系の数理と光ソリトン通信",
+    "episode_title": "運河を駆ける永遠の孤立波――ソリトンが紡ぐ世界への招待状",
+    "posted_at": "2026-11-30T11:11:42.928230+09:00",
+    "file_path": "content/2026-10-15_ep52_soliton_waves_kdv_equation_nonlinear_physics.md",
+    "status": "publish",
+    "references": [
+      "Zabusky, N. J., Kruskal, M. D. (1965). Interaction of \"Solitons\" in a Collisionless Plasma and the Recurrence of Initial States. *Physical Review Letters*, 15(6), 240-243. [https://doi.org/10.1103/physrevlett.15.240](https://doi.org/10.1103/physrevlett.15.240)",
+      "Gardner, C. S., Greene, J. M., Kruskal, M. D., Miura, R. M. (1967). Method for Solving the Korteweg-deVries Equation. *Physical Review Letters*, 19(19), 1095-1097. [https://doi.org/10.1103/physrevlett.19.1095](https://doi.org/10.1103/physrevlett.19.1095)",
+      "Hasegawa, A., Tappert, F. (1973). Transmission of stationary nonlinear optical pulses in dispersive dielectric fibers. I. Anomalous dispersion. *Applied Physics Letters*, 23(3), 142-144. [https://doi.org/10.1063/1.1654836](https://doi.org/10.1063/1.1654836)"
+    ]
   }
 ]

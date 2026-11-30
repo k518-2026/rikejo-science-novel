@@ -1822,5 +1822,17 @@
     "url": "stories/ep147-topological-photonics-laser-cavity.html",
     "image": "assets/images/ep147-topological-photonics-laser-cavity.png",
     "char_count": 7142
+  },
+  {
+    "no": 153,
+    "work_id": "ep148-coulomb-blockade-quantum-dot-qpc-sensor-nanofluidics",
+    "title": "電子の流れに立ち塞がる壁――クーロンブロックとナノ流体計測の攻攻",
+    "faculty": "物理工学系（量子輸送現象・ナノデバイス工学分野）",
+    "field": "物理学・宇宙・光学",
+    "theme": "ナノスケールの電荷計測と生体分子検出技術（ナノ流体学×固体物理学）",
+    "has_image": true,
+    "url": "stories/ep148-coulomb-blockade-quantum-dot-qpc-sensor-nanofluidics.html",
+    "image": "assets/images/ep148-coulomb-blockade-quantum-dot-qpc-sensor-nanofluidics.png",
+    "char_count": 6508
   }
 ]

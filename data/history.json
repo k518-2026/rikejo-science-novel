@@ -771,5 +771,20 @@
       "Gardner, C. S., Greene, J. M., Kruskal, M. D., Miura, R. M. (1967). Method for Solving the Korteweg-deVries Equation. *Physical Review Letters*, 19(19), 1095-1097. [https://doi.org/10.1103/physrevlett.19.1095](https://doi.org/10.1103/physrevlett.19.1095)",
       "Hasegawa, A., Tappert, F. (1973). Transmission of stationary nonlinear optical pulses in dispersive dielectric fibers. I. Anomalous dispersion. *Applied Physics Letters*, 23(3), 142-144. [https://doi.org/10.1063/1.1654836](https://doi.org/10.1063/1.1654836)"
     ]
+  },
+  {
+    "work_id": "ep53-quantum-annealing-ising-combinatorial-optimization",
+    "episode_num": 53,
+    "faculty": "情報理工学部・数理情報学科 ／ 先導量子コンピューティング研究センター（量子アルゴリズム・イジングモデル研究室）",
+    "theme": "巡回セールスマン問題や組合せ最適化問題をイジング模型に帰着させ、量子トンネル効果のゆらぎによって大域的最適解を探索する量子アニーリングの原理",
+    "episode_title": "量子のトンネルを越えて――迷路の果てにある最適解",
+    "posted_at": "2026-12-01T18:33:53.851729+09:00",
+    "file_path": "content/2026-10-15_ep53_quantum_annealing_ising_combinatorial_optimization.md",
+    "status": "publish",
+    "references": [
+      "Kadowaki, T., Nishimori, H. (1998). Quantum annealing in the transverse Ising model. *Physical Review E*, 58(5), 5355-5363. [https://doi.org/10.1103/physreve.58.5355](https://doi.org/10.1103/physreve.58.5355)",
+      "Farhi, E., Goldstone, J., Gutmann, S., Lapan, J., Lundgren, A., Preda, D. (2001). A Quantum Adiabatic Evolution Algorithm Applied to Random Instances of an NP-Complete Problem. *Science*, 292(5516), 472-475. [https://doi.org/10.1126/science.1057726](https://doi.org/10.1126/science.1057726)",
+      "Johnson, M. W., Amin, M. H. S., Gildert, S., Lanting, T., Hamze, F., Dickson, N., et al. (2011). Quantum annealing with manufactured spins. *Nature*, 473(7346), 194-198. [https://doi.org/10.1038/nature10012](https://doi.org/10.1038/nature10012)"
+    ]
   }
 ]

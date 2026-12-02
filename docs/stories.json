@@ -1846,5 +1846,17 @@
     "url": "stories/ep149-crystal-liquid-crystals-nematic-order-spatial-dynamics.html",
     "image": "assets/images/ep149-crystal-liquid-crystals-nematic-order-spatial-dynamics.png",
     "char_count": 6253
+  },
+  {
+    "no": 155,
+    "work_id": "ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain",
+    "title": "神経管から芽吹く秩序――自律発生とパターン形成の数学的探求 (Neural Morphogenesis and Pattern Formation)",
+    "faculty": "基礎理工学部・計算生物学研究室",
+    "field": "数学・数理科学",
+    "theme": "【生物情報科学】「自律発生（Self-Organizing）」と「反応拡散系」による器官の自己構築をシミュレーションし、物理的な培養実験で検証する物語。数学の偏微分方程式が生命の設計図として機能することを描く。",
+    "has_image": true,
+    "url": "stories/ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain.html",
+    "image": "assets/images/ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain.png",
+    "char_count": 6202
   }
 ]

@@ -1,8 +1,8 @@
 # 📋 分散ローカルLLM 自動作業リスト (`rikejo-science-novel`)
 
 - **会話ID**: `03e1e31e-29c5-4db4-b211-06e49e17b8bd`
-- **最終同期日時 (JST)**: `2026-11-30T09:00:02`
-- **進捗サマリー**: 全 **151** 話 （完了: **151** / 挿絵待ち: **0** / **PC起動時実行キュー(`queued`)**: **0** / プロット作成済: **0** / 未着手待機: **0**）
+- **最終同期日時 (JST)**: `2026-12-01T09:00:02`
+- **進捗サマリー**: 全 **154** 話 （完了: **154** / 挿絵待ち: **0** / **PC起動時実行キュー(`queued`)**: **0** / プロット作成済: **0** / 未着手待機: **0**）
 
 ## 🖥️ 各ローカルLLMサーバーの役割分担（メインPC電源オフ時も各ノード単体で自律実行）
 
@@ -22,6 +22,9 @@
 
 | 話数 | タスクID | タイトル | 執筆担当ノード | 執筆日 | 校閲 (`sff7020`) | 挿絵 (`kenomac-mini`) |
 |:---:|:---|:---|:---:|:---:|:---:|:---:|
+| #149 | `ep149-crystal-liquid-crystals-nematic-order-spatial-dynamics` | 無秩序な液体の中に隠された幾何学の美――液晶のネマチック構造と空間ダイナミクス | `rtx5060lp` | 2026-11-30 | 未校閲 | 🎨 (kenomac-mini) |
+| #148 | `ep148-coulomb-blockade-quantum-dot-qpc-sensor-nanofluidics` | 電子の流れに立ち塞がる壁――クーロンブロックとナノ流体計測の攻防 (Coulomb Blockade and Nanofluidic Sensing) | `rtx5060lp` | 2026-11-30 | 未校閲 | 🎨 (kenomac-mini) |
+| #147 | `ep147-topological-photonics-laser-cavity` | 光が回り込む円環――トポロジカルフォトニクスとレーザー空腔の美学 | `rtx5060lp` | 2026-11-30 | 未校閲 | 🎨 (kenomac-mini) |
 | #146 | `ep146-quantum-lidar-spatial-temporal-interferometry-navigation` | 時空に刻む光の紋様――量子LiDARと空間干渉計によるナビゲーション | `rtx5060lp` | 2026-11-28 | 未校閲 | 🎨 (kenomac-mini) |
 | #145 | `ep145-spontaneous-symmetry-breaking-crystal-growth-ferroelectric-polarization` | 結晶内部で踊る対称性の破れ――スピングラスと強誘電体の自発的分極 (Spontaneous Symmetry Breaking in Ferroelectrics) | `rtx5060lp` | 2026-11-28 | 未校閲 | 🎨 (kenomac-mini) |
 | #144 | `ep144-non-linear-dynamics-lock-in-chaos-synchronization` | 嵐の中のダンス――カオス同期と非線形ダイナミクスの美学 | `rtx5060lp` | 2026-11-28 | 未校閲 | 🎨 (kenomac-mini) |
@@ -29,6 +32,3 @@
 | #142 | `ep142-graphene-hall-effect-quantum-materials-display-battle` | 二重層のグラフェンが放つ異常ハル効果――二次元物質科学と文化祭出展バトル (半導体ではなく金属のように振る舞う不思議な材料を巡る対決) | `rtx5060lp` | 2026-11-27 | 未校閲 | 🎨 (kenomac-mini) |
 | #141 | `ep141-kelvin-scale-thermal-equilibrium-energy-transfer` | 熱平衡の境界で描く絶対零度の謎――ケルビンスケールとエネルギー保存則の実験室探偵 (温度計がなぜ壊れたのか、という日常トラブルを解決する物理実験) | `rtx5060lp` | 2026-11-27 | 未校閲 | 🎨 (kenomac-mini) |
 | #140 | `ep140-bioorthogonal-chemistry-in-vivo-copper-free-click` | 生きた細胞を傷つけずに結ぶ絆――生体内生体直交クリック化学と分子追跡 | `rtx5060lp` | 2026-11-26 | 未校閲 | 🎨 (kenomac-mini) |
-| #139 | `ep139-chaos-control-ogy-method-nonlinear-stabilization` | 嵐の軌道を蝶のひと振りで手懐ける――カオス制御と非線形フィードバック数理 | `rtx5060lp` | 2026-11-26 | 未校閲 | 🎨 (kenomac-mini) |
-| #138 | `ep138-synchrotron-radiation-undulator-relativistic-optics` | 光速の電子が放つ極限の閃光――放射光科学とアンジュレータの相対論的光学 | `rtx5060lp` | 2026-11-26 | 未校閲 | 🎨 (kenomac-mini) |
-| #137 | `ep137-astrochemistry-interstellar-dust-molecular-clouds-origin-of-water` | 絶対零度の塵に凍る生命の種――星間分子雲と宇宙化学の夜明け | `rtx5060lp` | 2026-11-25 | 未校閲 | 🎨 (kenomac-mini) |

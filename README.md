@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成（完全ローカルAI）**: Mac mini M4 ローカル環境（Ollama 構成作家 `qwen3.5:9b` × 執筆作家 `shosetsu` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の有料・商用生成AI APIは一切利用せず、Mac mini M4 上で文章と挿絵を作成して GitHub Pages に蓄積・公開しています。
-- **収録作品数**: 全 **154** 話（うち挿絵付き **154** 話 / 最終更新: 2026-12-01 18:33 JST）
+- **収録作品数**: 全 **155** 話（うち挿絵付き **155** 話 / 最終更新: 2026-12-02 10:08 JST）
 
 ---
 
@@ -168,6 +168,7 @@
 | 152 | **[光が回り込む円環――トポロジカルフォトニクスと「知る歓び」の美学](https://k518-2026.github.io/rikejo-science-novel/stories/ep147-topological-photonics-laser-cavity.html)** | [🌐Web版](https://k518-2026.github.io/rikejo-science-novel/stories/ep147-topological-photonics-laser-cavity.html) | [📄原稿](content/2026-11-30_ep147_topological_photonics_laser_cavity.md) | [🎨挿絵](content/2026-11-30_ep147_topological_photonics_laser_cavity.png) | 情報工学科・応用物理学研究室 | 「光の経路」を幾何学的な形状で制御する新しいレーザー技術。閉じたループ構造を持つ環状レーザ空腔において、内部物質が存在せずとも光子が回り続ける『ホログラフィック・モード（Holographic Mode）」の実現と、文化祭出展バトルでの他校との競演を描く。 | 7,142字 |
 | 153 | **[電子の流れに立ち塞がる壁――クーロンブロックとナノ流体計測の攻攻](https://k518-2026.github.io/rikejo-science-novel/stories/ep148-coulomb-blockade-quantum-dot-qpc-sensor-nanofluidics.html)** | [🌐Web版](https://k518-2026.github.io/rikejo-science-novel/stories/ep148-coulomb-blockade-quantum-dot-qpc-sensor-nanofluidics.html) | [📄原稿](content/2026-11-30_ep148_coulomb_blockade_quantum_dot_qpc_sensor_nanofluidics.md) | [🎨挿絵](content/2026-11-30_ep148_coulomb_blockade_quantum_dot_qpc_sensor_nanofluidics.png) | 物理工学系（量子輸送現象・ナノデバイス工学分野） | ナノスケールの電荷計測と生体分子検出技術（ナノ流体学×固体物理学） | 6,508字 |
 | 154 | **[無秩序な液体の中に隠された幾何学の美――液晶のネマチック構造と空間ダイナミクス](https://k518-2026.github.io/rikejo-science-novel/stories/ep149-crystal-liquid-crystals-nematic-order-spatial-dynamics.html)** | [🌐Web版](https://k518-2026.github.io/rikejo-science-novel/stories/ep149-crystal-liquid-crystals-nematic-order-spatial-dynamics.html) | [📄原稿](content/2026-11-30_ep149_crystal_liquid_crystals_nematic_order_spatial_dynamics.md) | [🎨挿絵](content/2026-11-30_ep149_crystal_liquid_crystals_nematic_order_spatial_dynamics.png) | 物理・化学系教員（素材科学専攻） | 液晶分子配向・屈折率異方性・光散乱理論（ブラッグ回折）を用いた新しい光学デバイスの開発。 | 6,253字 |
+| 155 | **[神経管から芽吹く秩序――自律発生とパターン形成の数学的探求 (Neural Morphogenesis and Pattern Formation)](https://k518-2026.github.io/rikejo-science-novel/stories/ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain.html)** | [🌐Web版](https://k518-2026.github.io/rikejo-science-novel/stories/ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain.html) | [📄原稿](content/2026-12-02_ep150_neural_morphogenesis_embryonic_patterns_self_assembling_brain.md) | [🎨挿絵](content/2026-12-02_ep150_neural_morphogenesis_embryonic_patterns_self_assembling_brain.png) | 基礎理工学部・計算生物学研究室 | 【生物情報科学】「自律発生（Self-Organizing）」と「反応拡散系」による器官の自己構築をシミュレーションし、物理的な培養実験で検証する物語。数学の偏微分方程式が生命の設計図として機能することを描く。 | 6,202字 |
 
 ---
 

@@ -1858,5 +1858,17 @@
     "url": "stories/ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain.html",
     "image": "assets/images/ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain.png",
     "char_count": 6202
+  },
+  {
+    "no": 156,
+    "work_id": "ep151-fractal-dimension-brownian-motion-particle-tracking",
+    "title": "ブラウン運動とフラクタル次元で解く、教室に潜む「異物」の正体 (数学的探偵：確率論と分形)",
+    "faculty": "数学科・情報科学科（確率過程解析）",
+    "field": "数学・数理科学",
+    "theme": "ブラウン運動（Brownian Motion）を用いた粒子追跡技術とフラクタル次元による異物検出・同定。確率論と分形幾何学の応用を通じて、学校内の「なぜか動かない」謎の装置に潜む故障原因を特定する物語。",
+    "has_image": true,
+    "url": "stories/ep151-fractal-dimension-brownian-motion-particle-tracking.html",
+    "image": "assets/images/ep151-fractal-dimension-brownian-motion-particle-tracking.png",
+    "char_count": 7332
   }
 ]

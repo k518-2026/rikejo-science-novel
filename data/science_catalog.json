@@ -3876,5 +3876,105 @@
         "query": "Mie S Light by Small Particles Annalen der Physik 1908 (Foundational for scattering theory)"
       }
     ]
+  },
+  {
+    "id": "ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain",
+    "episode_num": 150,
+    "title": "神経管から芽吹く秩序――自律発生とパターン形成の数学的探求 (Neural Morphogenesis and Pattern Formation)",
+    "faculty": "基礎理工学部・計算生物学研究室",
+    "protagonist": "佐々木蓮（ささき れん）2年次生。理系ですが、生物の情報処理としての側面に強く惹かれる学生。数学的直感とコーディング能力を併せ持つ。",
+    "mentor": "伊藤博士・准教授。発生生物学専門だが、パターン形成の数理モデル化に情熱を持つ。「細胞は計算機である」と信じる研究者。",
+    "theme": "【生物情報科学】「自律発生（Self-Organizing）」と「反応拡散系」による器官の自己構築をシミュレーションし、物理的な培養実験で検証する物語。数学の偏微分方程式が生命の設計図として機能することを描く。",
+    "modern_tech": "AI アーキタイプ学習モデルとの対比（データ主導vs法則発見）と、リアルタイム細胞培養モニタリングシステムの使用。",
+    "summary": "「なぜ同じ遺伝子を持つ生物が複雑な形になるのか？」という問いに答えるため、佐々木蓮はミニ先生として高校の特別講座で高校生らに対して、「アラン・チューリングのパターン形成理論」の実演を行うこととなるが、実験室では培養細胞（ヒト多能性幹細胞由来神経前駆細胞）を用いた「反応拡散系シミュレーション」が予期せぬ挙動を示し失敗に終わる。挫折した佐々木は伊藤博士の元で、数学的モデルと実際の生体分子濃度勾配を照らし合わせる研究を行う。「モルフォゲン（形態形成誘導物質）の拡散係数」と「分倍率」が生物学的なパターンを生み出す鍵であることを突き止める。最終的に高校講座では、単なるデモンストレーションではなく、「数学的モデルから予測された空間的な濃度分布を可視化し、それが実際の神経管形成の原理とどう一致するか（あるいは異なるか）」という驚くべき発見を示すことで、生徒たちの理解を一変させる成功をおさめる。",
+    "crossref_queries": [
+      {
+        "label": "Turing Pattern Formation Classic Model",
+        "query": "Alan Turing morphogenesis mathematical model reaction diffusion equation pattern formation"
+      },
+      {
+        "label": "Synthetic Biology Synthetic Oscillator Repressilator Circuit (Related Concept)",
+        "query": "Elowitz Leibler synthetic biology genetic oscillator repressilator circuit Nature Science"
+      },
+      {
+        "label": "Recent Neural Tube Morphogenesis Research",
+        "query": "neural tube development morphogen gradient Wnt Shh signaling self-organization PNAS Cell Biology"
+      }
+    ]
+  },
+  {
+    "id": "ep151-fractal-dimension-brownian-motion-particle-tracking",
+    "episode_num": 151,
+    "title": "ブラウン運動とフラクタル次元で解く、教室に潜む「異物」の正体 (数学的探偵：確率論と分形)",
+    "faculty": "数学科・情報科学科（確率過程解析）",
+    "protagonist": "理系部活のエリートだが、現実世界での目に見えない現象に苦手意識を持っていた女子高生「早川ミサキ」。彼女は乱雑なデータに対しては冷たいが、背後にある数学的な秩序には敏感。教職課程としては『理科の非公式指導者（サイエンス・コネクター）』としての能力を開花させる道筋を描く。",
+    "mentor": "数学科で統計学を専攻し、教育工学にも詳しい教授「山本健二」。彼はミサキに『確率分布と不確かさの扱い方』を教えているが、今回は彼女の直感力を数学的厳密さと融合させることを期待している。",
+    "theme": "ブラウン運動（Brownian Motion）を用いた粒子追跡技術とフラクタル次元による異物検出・同定。確率論と分形幾何学の応用を通じて、学校内の「なぜか動かない」謎の装置に潜む故障原因を特定する物語。",
+    "modern_tech": "単なる目視や一般的な測定機器ではなく、「デジタル映像解析ソフトウェア（OpenCV など）を用いた粒子トラッキング法」と「画像ノイズ除去アルゴリズム」、そして計算された「フラクタル次元（分形維数）」による構造分析を組み合わせる。これは、古典的なブラウン運動の理論が現代の情報処理技術とどう結びつくかを示す事例である。",
+    "summary": "文化祭前の理科実験室で、重要機材の一つである粒子観測カメラのレンズに「黒い点」がついて動かなくなっているトラブルが発生する。「目に見える汚れだから」と掃除を試みるも、実は外部からの埃ではなく、装置内部から発せられる微細な不純物（ナノ粒子）が異常に増殖していることが判明。この現象は通常の拡散とは異なり、特定のパターンで聚集していたためだ。\n\n早川ミサキと山本教授のチームは、「これは単なる故障ではなく、『確率論的な挙動』が見せているサインではないか？」と考え出す。彼らはブラウン運動（無秩序な熱振動）から出発し、粒子がどのように移動するかをモデル化して解析する。\n\nしかし、観測された軌跡には「通常のリズムがない」という違和感があるため、単なる拡散ではなく「フラクタル構造」を持つ異常挙動である可能性に気づく。彼らは画像処理アルゴリズムで数百万個の粒子を追跡し、その経路から『ハルトマン次元（Hausdorff dimension）』を計算する。\n\n算出された値が整数でない（非整数次元＝フラクタル）、つまり空間的な秩序と無秩序の境界にあるという結論に至る。これはナノ材料が生体分子のように自己複製・自組織化している可能性を示唆しており、装置内部に特定の化学反応を起こさせる「触媒」が存在することを意味した。\n\nチームは即座に安全対策を講じつつも、「なぜこの場所か？」の謎を追うために学校外の環境調査へ乗り出し、地元の工場から流出する微量な金属カチオンが原因である可能性を検証。最終的に、数学的モデルと化学分析を組み合わせて「特定のイオン濃度でナノ粒子生成が加速している」というメカニズムを解明し、トラブル解決とともに『理科の先生になる道』において、『現象だけでなく背後にある数理構造まで読み取る力（データサイエンス的思考）』の重要性を実践的に学ぶことになる。",
+    "crossref_queries": [
+      {
+        "label": "Brownian Motion Modeling & Analysis",
+        "query": "Mandelbrot, B. (1983). The Fractal Geometry of Nature."
+      },
+      {
+        "label": "Particle Tracking Algorithms in Microscopy",
+        "query": "Siggia, E. D., et al. (2004). 'Brownian dynamics simulations and trajectory analysis' in PNAS or similar high-impact journals focusing on single-particle tracking."
+      },
+      {
+        "label": "Fractal Dimension Calculation Methods",
+        "query": "Taylor, G. I., & Franck, J. W. (1953). 'Brownian motion of particles' or similar foundational papers in Journal of Colloid and Interface Science."
+      }
+    ]
+  },
+  {
+    "id": "ep152-graphene-sensor-bio-recognition-molecular-locking",
+    "episode_num": 152,
+    "title": "分子が鍵をかける――グラフェン電極と生体認識の化学戦術（バイオセンサー応用）",
+    "faculty": "理学部・化学工学科 / 教授：森田健二（有機エレクトロニクス分野）",
+    "protagonist": "三年組、分析化学専攻の少女『星野ミライ』。分子との親和性や官能基の特異的結合に強い感性を持つが、従来の酵素系センサーのコスト高・不安定性で悩んでいた。",
+    "mentor": "教授の森田健二氏（グラフェンナノコンポジット開発）と、教職キャリアを志す同級生の佐藤先生（理科学習指導者）。",
+    "theme": "生体分子認識・官能基特異的結合・ナノ材料応用・化学教育への接続",
+    "modern_tech": "グラフェン表面に直接固定化したDNA配列やペプチド鎖を利用した、酵素を使わない「アポサイト」型のバイオセンサー。特定のタンパク質（抗原）が存在すると電流が劇的に増大する現象を再現し、医療現場での迅速検査キット開発へ繋げる技術です。",
+    "summary": "[文化祭出展バトル] 「理科の夜明け」と題された校内・他校合同のオープンイベントで、「未来の診断機」ブース対決が行われる。従来の酵素依存型バイオセンサーは保存性やコストに課題があったが、グラフェン電極表面に直接生体分子（DNA/タンパク質）を固定化し「アポサイト」として機能させる新手法で他校を下す劇的な逆転劇を展開する。化学反応の原理理解から実験室での試作までを描きつつ、「理科の先生として、誰でも身近な科学技術を教えられるように解説できるか？」という教職キャリアへの視点も絡めながら、生体分子認識とナノ材料工学が融合した新しい教育モデルを確立していく物語である。",
+    "crossref_queries": [
+      {
+        "label": "グラフェン電極を用いた高感度DNA検出法（Nature Nanotechnology）",
+        "query": "Direct electrochemical detection of DNA using graphene electrodes for biosensing applications Nature Nanotechnology"
+      },
+      {
+        "label": "酵素を使わないバイオセンサーの最新動向（Chemical Reviews）",
+        "query": "Enzyme-free biorecognition strategies based on aptamers and nanomaterials Chemical Reviews 2015-2018"
+      },
+      {
+        "label": "グラフェンと生体分子の相互作用に関するレビュー（ACS Nano）",
+        "query": "Interaction mechanisms between graphene surfaces and biomolecules for biosensor design ACS Nano J. Phys. Chem."
+      }
+    ]
+  },
+  {
+    "id": "ep153-quantum-entanglement-holographic-memory-super-resolution",
+    "episode_num": 153,
+    "title": "量子もつれで描く光のホログラム――超解像とメモリ化された過去（エピソード153）",
+    "faculty": "情報科学・光学物理学部",
+    "protagonist": "林 (ハヤシ) 千尋さん。高校2年生。理系文芸書評の執筆が趣味で、現象を言葉に落とし込むのが得意な「記録者」。",
+    "mentor": "佐々木先生（光学・量子情報科学）。光子のスピン軌道結合や超解像技術への関心が深い教授。",
+    "theme": "【光の記憶と情報の保存】：従来の物理限界を超えて、空間的な位置情報を「ホログラム」として記録し、ノイズに強固な『量子メモリ』として再構築する光学・情報科学（Quantum Holography & Super-resolution Imaging）。",
+    "modern_tech": "STED顕微鏡原理を用いた超解像技術と、光子のビームスプリッタリングを利用したホログラフィックイメージング。",
+    "summary": "「放課後サイエンス・キャンパス」第153話では、光学部の林千尋さんが主導する新しい実験が文化祭出展バトルで最大の危機に陥る。「光子の干渉縞（パターン）」を記録する装置は、振動と熱揺らぎの影響を受けやすく、画像がボヤけてしまうという致命的な欠陥が発覚した。対立するのは、従来の高感度カメラ性能のみを追求し、「解像度を上げれば何でも見える」という古典的な唯物論に固執している機械工学部のライバルチームである。「写メ部」vs「光学物理」、そして「情報の忠実さ（Fidelity）」と「再現性（Reproducibility）」の対決が繰り広げられる。しかし、実験室でのトラブル解決のため、林千尋さんは佐々木教授から教えられ、「解像度を上げるだけでなく、空間情報を『ホログラム』として記録し、後で計算によって再構成する手法」へと思考を転換させる。「量子もつれ（エンタングルメント）」の概念と類似した原理を用い、散乱光や屈折率の変化といったノイズに強い「位相干渉パターン」として情報を保存・伝送する新方式へ技術を進化。ライバルチームとの激しい議論を経て、「解像度の高さは数値ではなく『情報の定着度』である」という結論に至る。最終的に、両校の技術を融合させ、ノイズに汚染された環境下でも鮮明な画像を再生成させる共闘実験が成功し、科学者としての「記録と伝承」の意味について深く考察する結末となる。",
+    "crossref_queries": [
+      {
+        "label": "Quantum Holography Memory",
+        "query": "quantum holographic memory entanglement storage experiment quantum optics nature science physics review"
+      },
+      {
+        "label": "Super-resolution Imaging Principle",
+        "query": "STED microscopy super resolution nonlinear optical saturation point spread function cell biology jacs pnas"
+      },
+      {
+        "label": "Holographic Data Storage Limitations",
+        "query": "optical data storage hologram diffraction efficiency information density capacity limit physics review nature materials science"
+      }
+    ]
   }
 ]

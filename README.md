@@ -6,7 +6,7 @@
 
 - **執筆・挿絵生成（完全ローカルAI）**: Mac mini M4 ローカル環境（Ollama 構成作家 `qwen3.5:9b` × 執筆作家 `shosetsu` ＆ Draw Things `FLUX.2 [klein] 4B`）
 - **外部生成AI API不使用**: 外部の有料・商用生成AI APIは一切利用せず、Mac mini M4 上で文章と挿絵を作成して GitHub Pages に蓄積・公開しています。
-- **収録作品数**: 全 **157** 話（うち挿絵付き **157** 話 / 最終更新: 2026-12-02 10:19 JST）
+- **収録作品数**: 全 **158** 話（うち挿絵付き **158** 話 / 最終更新: 2026-12-02 10:25 JST）
 
 ---
 
@@ -171,6 +171,7 @@
 | 155 | **[神経管から芽吹く秩序――自律発生とパターン形成の数学的探求 (Neural Morphogenesis and Pattern Formation)](https://k518-2026.github.io/rikejo-science-novel/stories/ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain.html)** | [🌐Web版](https://k518-2026.github.io/rikejo-science-novel/stories/ep150-neural-morphogenesis-embryonic-patterns-self-assembling-brain.html) | [📄原稿](content/2026-12-02_ep150_neural_morphogenesis_embryonic_patterns_self_assembling_brain.md) | [🎨挿絵](content/2026-12-02_ep150_neural_morphogenesis_embryonic_patterns_self_assembling_brain.png) | 基礎理工学部・計算生物学研究室 | 【生物情報科学】「自律発生（Self-Organizing）」と「反応拡散系」による器官の自己構築をシミュレーションし、物理的な培養実験で検証する物語。数学の偏微分方程式が生命の設計図として機能することを描く。 | 6,202字 |
 | 156 | **[ブラウン運動とフラクタル次元で解く、教室に潜む「異物」の正体 (数学的探偵：確率論と分形)](https://k518-2026.github.io/rikejo-science-novel/stories/ep151-fractal-dimension-brownian-motion-particle-tracking.html)** | [🌐Web版](https://k518-2026.github.io/rikejo-science-novel/stories/ep151-fractal-dimension-brownian-motion-particle-tracking.html) | [📄原稿](content/2026-12-02_ep151_fractal_dimension_brownian_motion_particle_tracking.md) | [🎨挿絵](content/2026-12-02_ep151_fractal_dimension_brownian_motion_particle_tracking.png) | 数学科・情報科学科（確率過程解析） | ブラウン運動（Brownian Motion）を用いた粒子追跡技術とフラクタル次元による異物検出・同定。確率論と分形幾何学の応用を通じて、学校内の「なぜか動かない」謎の装置に潜む故障原因を特定する物語。 | 7,332字 |
 | 157 | **[分子が鍵をかける――グラフェン電極の「触覚」が生み出す未来診断機](https://k518-2026.github.io/rikejo-science-novel/stories/ep152-graphene-sensor-bio-recognition-molecular-locking.html)** | [🌐Web版](https://k518-2026.github.io/rikejo-science-novel/stories/ep152-graphene-sensor-bio-recognition-molecular-locking.html) | [📄原稿](content/2026-12-02_ep152_graphene_sensor_bio_recognition_molecular_locking.md) | [🎨挿絵](content/2026-12-02_ep152_graphene_sensor_bio_recognition_molecular_locking.png) | 理学部・化学工学科 / 教授：森田健二（有機エレクトロニクス分野） | 生体分子認識・官能基特異的結合・ナノ材料応用・化学教育への接続 | 6,439字 |
+| 158 | **[量子もつれで描く光のホログラム――超解像とメモリ化された過去（エピソード153）](https://k518-2026.github.io/rikejo-science-novel/stories/ep153-quantum-entanglement-holographic-memory-super-resolution.html)** | [🌐Web版](https://k518-2026.github.io/rikejo-science-novel/stories/ep153-quantum-entanglement-holographic-memory-super-resolution.html) | [📄原稿](content/2026-12-02_ep153_quantum_entanglement_holographic_memory_super_resolution.md) | [🎨挿絵](content/2026-12-02_ep153_quantum_entanglement_holographic_memory_super_resolution.png) | 情報科学・光学物理学部 | 【光の記憶と情報の保存】：従来の物理限界を超えて、空間的な位置情報を「ホログラム」として記録し、ノイズに強固な『量子メモリ』として再構築する光学・情報科学（Quantum Holography & Super-resolution Imaging）。 | 7,669字 |
 
 ---
 

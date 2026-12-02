@@ -1882,5 +1882,17 @@
     "url": "stories/ep152-graphene-sensor-bio-recognition-molecular-locking.html",
     "image": "assets/images/ep152-graphene-sensor-bio-recognition-molecular-locking.png",
     "char_count": 6439
+  },
+  {
+    "no": 158,
+    "work_id": "ep153-quantum-entanglement-holographic-memory-super-resolution",
+    "title": "量子もつれで描く光のホログラム――超解像とメモリ化された過去（エピソード153）",
+    "faculty": "情報科学・光学物理学部",
+    "field": "情報学・AI",
+    "theme": "【光の記憶と情報の保存】：従来の物理限界を超えて、空間的な位置情報を「ホログラム」として記録し、ノイズに強固な『量子メモリ』として再構築する光学・情報科学（Quantum Holography & Super-resolution Imaging）。",
+    "has_image": true,
+    "url": "stories/ep153-quantum-entanglement-holographic-memory-super-resolution.html",
+    "image": "assets/images/ep153-quantum-entanglement-holographic-memory-super-resolution.png",
+    "char_count": 7669
   }
 ]

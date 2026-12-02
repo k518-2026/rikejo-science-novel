@@ -786,5 +786,20 @@
       "Farhi, E., Goldstone, J., Gutmann, S., Lapan, J., Lundgren, A., Preda, D. (2001). A Quantum Adiabatic Evolution Algorithm Applied to Random Instances of an NP-Complete Problem. *Science*, 292(5516), 472-475. [https://doi.org/10.1126/science.1057726](https://doi.org/10.1126/science.1057726)",
       "Johnson, M. W., Amin, M. H. S., Gildert, S., Lanting, T., Hamze, F., Dickson, N., et al. (2011). Quantum annealing with manufactured spins. *Nature*, 473(7346), 194-198. [https://doi.org/10.1038/nature10012](https://doi.org/10.1038/nature10012)"
     ]
+  },
+  {
+    "work_id": "ep54-icecube-neutrino-astronomy-multimessenger-physics",
+    "episode_num": 54,
+    "faculty": "理学部・宇宙物理学科 ／ 宇宙線研究所（高エネルギーニュートリノ天文学研究室）",
+    "theme": "南極氷河深部1立方キロメートルに展開された超巨大検出器IceCubeによる高エネルギー宇宙ニュートリノ検出と、ブレーザー放射源同定・マルチメッセンジャー天文学の幕開け",
+    "episode_title": "南極の氷底から届く幽霊粒子の手紙——IceCube とニュートリノ天文学",
+    "posted_at": "2026-12-03T01:24:13.754744+09:00",
+    "file_path": "content/2026-10-16_ep54_icecube_neutrino_astronomy_multimessenger_physics.md",
+    "status": "publish",
+    "references": [
+      "IceCube Collaboration* (2013). Evidence for High-Energy Extraterrestrial Neutrinos at the IceCube Detector. *Science*, 342(6161). [https://doi.org/10.1126/science.1242856](https://doi.org/10.1126/science.1242856)",
+      "Franckowiak, A. (2019). Detection of a flaring blazar coincident with an IceCube high-energy neutrino. *EPJ Web of Conferences*, 207, 02001. [https://doi.org/10.1051/epjconf/201920702001](https://doi.org/10.1051/epjconf/201920702001)",
+      "Halzen, F., Klein, S. R. (2010). Invited Review Article: IceCube: An instrument for neutrino astronomy. *Review of Scientific Instruments*, 81(8). [https://doi.org/10.1063/1.3480478](https://doi.org/10.1063/1.3480478)"
+    ]
   }
 ]

@@ -1870,5 +1870,17 @@
     "url": "stories/ep151-fractal-dimension-brownian-motion-particle-tracking.html",
     "image": "assets/images/ep151-fractal-dimension-brownian-motion-particle-tracking.png",
     "char_count": 7332
+  },
+  {
+    "no": 157,
+    "work_id": "ep152-graphene-sensor-bio-recognition-molecular-locking",
+    "title": "分子が鍵をかける――グラフェン電極の「触覚」が生み出す未来診断機",
+    "faculty": "理学部・化学工学科 / 教授：森田健二（有機エレクトロニクス分野）",
+    "field": "化学・薬学・材料",
+    "theme": "生体分子認識・官能基特異的結合・ナノ材料応用・化学教育への接続",
+    "has_image": true,
+    "url": "stories/ep152-graphene-sensor-bio-recognition-molecular-locking.html",
+    "image": "assets/images/ep152-graphene-sensor-bio-recognition-molecular-locking.png",
+    "char_count": 6439
   }
 ]

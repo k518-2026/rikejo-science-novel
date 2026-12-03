@@ -801,5 +801,20 @@
       "Franckowiak, A. (2019). Detection of a flaring blazar coincident with an IceCube high-energy neutrino. *EPJ Web of Conferences*, 207, 02001. [https://doi.org/10.1051/epjconf/201920702001](https://doi.org/10.1051/epjconf/201920702001)",
       "Halzen, F., Klein, S. R. (2010). Invited Review Article: IceCube: An instrument for neutrino astronomy. *Review of Scientific Instruments*, 81(8). [https://doi.org/10.1063/1.3480478](https://doi.org/10.1063/1.3480478)"
     ]
+  },
+  {
+    "work_id": "ep55-finite-element-method-fluid-structure-applied-math",
+    "episode_num": 55,
+    "faculty": "工学部・システム創成学科 ／ 大学院情報理工学系研究科（計算数理・シミュレーション工学研究室）",
+    "theme": "複雑な形状の偏微分方程式を無数の微小メッシュ（三角形・四面体）に分割して解く「有限要素法（FEM）」と弱形式・変分原理の数学、流体-構造連成解析",
+    "episode_title": "複雑な世界を小さな三角形にほどく午後――有限要素法と構造解析の幾何学",
+    "posted_at": "2026-12-04T05:43:05.353585+09:00",
+    "file_path": "content/2026-10-16_ep55_finite_element_method_fluid_structure_applied_math.md",
+    "status": "publish",
+    "references": [
+      "Courant, R. (1943). Variational methods for the solution of problems of equilibrium and vibrations. *Bulletin of the American Mathematical Society*, 49(1), 1-23. [https://doi.org/10.1090/s0002-9904-1943-07818-4](https://doi.org/10.1090/s0002-9904-1943-07818-4)",
+      "Schönheinz, H. (1975). G. Strang / G. J. Fix, An Analysis of the Finite Element Method. (Series in Automatic Computation. XIV + 306 S. m. Fig. Englewood Clifs, N. J. 1973. Prentice‐Hall, Inc.. *ZAMM - Journal of Applied Mathematics and Mechanics / Zeitschrift für Angewandte Mathematik und Mechanik*, 55(11), 696-697. [https://doi.org/10.1002/zamm.19750551121](https://doi.org/10.1002/zamm.19750551121)",
+      "Belytschko, T. (1989). The Finite Element Method: Linear Static and Dynamic Finite Element Analysis: Thomas J. R. Hughes. *Computer-Aided Civil and Infrastructure Engineering*, 4(3), 245-246. [https://doi.org/10.1111/j.1467-8667.1989.tb00025.x](https://doi.org/10.1111/j.1467-8667.1989.tb00025.x)"
+    ]
   }
 ]

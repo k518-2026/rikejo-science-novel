@@ -1894,5 +1894,17 @@
     "url": "stories/ep153-quantum-entanglement-holographic-memory-super-resolution.html",
     "image": "assets/images/ep153-quantum-entanglement-holographic-memory-super-resolution.png",
     "char_count": 7669
+  },
+  {
+    "no": 159,
+    "work_id": "ep154-stochastic-resonance-biomimetic-signal-processing-neurobiology",
+    "title": "ノイズの海を泳ぐための旋律――確率共鳴が導く、微かな鼓動の正体",
+    "faculty": "生物情報科学・工学",
+    "field": "情報学・AI",
+    "theme": "確率共鳴（Stochastic Resonance）と神経系における情報の伝達効率の極限",
+    "has_image": true,
+    "url": "stories/ep154-stochastic-resonance-biomimetic-signal-processing-neurobiology.html",
+    "image": "assets/images/ep154-stochastic-resonance-biomimetic-signal-processing-neurobiology.png",
+    "char_count": 6697
   }
 ]

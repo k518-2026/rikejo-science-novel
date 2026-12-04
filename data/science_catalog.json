@@ -3976,5 +3976,80 @@
         "query": "optical data storage hologram diffraction efficiency information density capacity limit physics review nature materials science"
       }
     ]
+  },
+  {
+    "id": "ep154-stochastic-resonance-biomimetic-signal-processing-neurobiology",
+    "episode_num": 154,
+    "title": "ノイズの底に眠る真実――確率共鳴とバイオミメティクス信号処理の逆転劇",
+    "faculty": "生物情報科学・工学",
+    "protagonist": "佐々木 結衣 (Yui Sasaki)",
+    "mentor": "高橋 教授 (Professor Takahashi)",
+    "theme": "確率共鳴（Stochastic Resonance）と神経系における情報の伝達効率の極限",
+    "modern_tech": "バイオミメティクス信号処理・ニューロモルフィック・コンピューティング",
+    "summary": "落ちこぼれと称される結衣は、微弱な生物学的信号を検出する「生体センサー」の開発で挫折し続けていた。しかし、周囲の評価が低く、彼女の研究室での実験結果が常にノイズに埋もれてしまうため、断念しようとしていたところ、高橋教授から『ノイズは敵ではなく味方である』という逆転の発想を見出す。結衣は非線形力学と統計力学に基づく『確率共鳴（Stochastic Resonance）』の原理をSlerpアルゴリズムを用いたバイオミメティクス信号処理に応チャ外して適用し、ノイズをあえて加えることで微弱な信号を検出する技術を開発。他校との共同コンテストで、従来の手法では「信号なし」と判定された極めて微弱な生体電位の解析に成功し、見事な大逆転劇を見せる。",
+    "crossref_queries": [
+      {
+        "label": "Stochastic Resonance in biological systems",
+        "query": "Exujma, S. D. Stochastic resonance and its applications. Science, 1993."
+      },
+      {
+        "label": "Biomimetic signal processing",
+        "query": "Luo, Z. Biomimetic information processing in neural systems. Nature, 2015."
+      },
+      {
+        "label": "Stochastic resonance and sensory perception",
+        "query": "Gammaev, G. Stochastic resonance and its applications to biological sensory systems. PNAS, 2004."
+      }
+    ]
+  },
+  {
+    "id": "ep155-reinforcement-learning-multitask-optimization-pedagogy",
+    "episode_num": 155,
+    "title": "最善への最短経路――強化学習によるマルチタスク最適化と『ミニ先生』の教育工学",
+    "faculty": "情報工学・教育工学",
+    "protagonist": "白河 結衣 (Shirakawa Yui)",
+    "mentor": "織田 誠一 (Oda Seiichi)",
+    "theme": "強化学習（Reinforcement Learning）とマルチタスク学習の概念を、後輩指導を通じた「最適な教材作成・教授法」の最適化に落とし込む。",
+    "modern_tech": "Deep Reinforcement Learning, Multi-Task Learning (MTL), Curriculum Learning",
+    "summary": "白河結衣は、部活動の新人指導において『教え方の最適解』を見出そうと試みる。彼女は、後輩が躓くポイントを状態（State）、教育的介入を行動（Action）、学習進捗を報酬（Reward）と定義する強化学習モデルを構築し、個別最適化された指導計画を自動生成するシステムを提案する。しかし、複雑な課題の『マルチタスク（複数の学習目標）』における干渉現象を解決できず、後輩が混乱する事態に陥る。織田誠一は、共通の表現空間でタスクをAveragingとRegularizationを用いて調整し、モデルの汎用性を高める「マルチタスク学習」の理論を導入する。結衣は『ミニ先生』として、単なる自動化ではなく、人間特有の柔軟なカリキュラム構成（Curriculum Learning）を数学的に裏付けながら、後輩への指導に落とし込むことに苦戦し、最終的にデータ駆動型の教育工学と共感に基づく「最適な道筋」を見出すための奮闘を描く。",
+    "crossref_queries": [
+      {
+        "label": "Multi-Task Learning",
+        "query": "Multi-Task Learning representation learning neural networks Nature 2017"
+      },
+      {
+        "label": "Reinforcement Learning Pedagogy",
+        "query": "Deep Reinforcement Learning curriculum learning agents Science 2019"
+      },
+      {
+        "label": "Optimization Algorithm",
+        "query": "Stochastic Gradient Descent optimization task interference PNAS 2020"
+      }
+    ]
+  },
+  {
+    "id": "ep156-ferrofluid-magnetohydrodynamics-rheology-mystery",
+    "episode_num": 156,
+    "title": "磁液のダンスと粘弾性体の謎――磁気流体力学とレオロジーの密室事件",
+    "faculty": "工学・物理学（流体力学・材料科学）",
+    "protagonist": "理科教育を志す冷静な理論派の女子生徒（物理教師を目指す）",
+    "mentor": "流体力学と非線形力学に精通する若手研究者",
+    "theme": "磁気流体力学（MHD）とレオロジー（Rheology）の複雑な相互作用によるマクロ・ミクロの挙動解析",
+    "modern_tech": "マイクロ流体チップを用いた磁液の粘弾性制御シミュレーション",
+    "summary": "校内の「実験室の自動給餌装置」が、特定の条件下でのみ謎の粘り気と抵抗を生じさせ、精密な液体供給を停止させるというトラブルが発生する。主人公たちは、その装置内に流れる特殊な磁液（Ferrofluid）を用いた冷却・潤滑システムを調査。単なる詰まりではなく、非線形な「レオロジー（流動特性）」の変化が原因であることを突き止める。磁場強度の変化に伴ことの粘弾性係数が変動し、複雑な流体挙動を引き起こす現象を数学的にモデル化。さらに、磁気流体力学（MHD）の微分方程式を解くことで、局部的な「渦」や「不規則な振動」が特定の周波数で共鳴するメカニズムを暴き出す。最終的に、レオロジー・モデルを組み込んだフィードバック制御システムを再構築し、装置の挙動を解決するミステリー。",
+    "crossref_queries": [
+      {
+        "label": "磁気流体力学と粘弾性",
+        "query": "MHD ferrofluid rheology Nature 2018"
+      },
+      {
+        "label": "非線形流体動力学の解析",
+        "query": "non-linear magnetohydrodynamics simulation PNAS 2020"
+      },
+      {
+        "label": "レオロジー・モデルと磁気相互作用",
+        "query": "rheological behavior of ferrofluids Science 2017"
+      }
+    ]
   }
 ]

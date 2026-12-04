@@ -1840,8 +1840,8 @@ Based on the following Japanese science novel episode (structured into 4 scenes:
         progress_callback: Optional[Callable[[str], None]] = None,
     ) -> Tuple[Optional[Path], str]:
         """
-        Generates a vertical 512x1024 4-panel comic strip (Yonkoma manga layout for 起承転結)
-        using Draw Things HTTP API (`http://kenomac-mini:7860/sdapi/v1/txt2img`, model `flux_2_klein_base_9b_i8x.ckpt`).
+        Generates a vertical 768x1536 4-panel comic strip (Yonkoma manga layout for 起承転結)
+        using Draw Things HTTP API (`http://kenomac-mini:7860/sdapi/v1/txt2img`, model `flux_2_klein_4b_i8x.ckpt` distilled).
         Returns (saved_image_path_or_None, english_prompt_used).
         """
         dt_conn = self.check_draw_things_connection()
@@ -1865,10 +1865,10 @@ Based on the following Japanese science novel episode (structured into 4 scenes:
                 episode_title=episode_title,
             )
 
-        dt_model = dt_conn.get("model", "flux_2_klein_base_9b_i8x.ckpt")
+        dt_model = dt_conn.get("model", "flux_2_klein_4b_i8x.ckpt")
         if progress_callback:
             progress_callback(f"Draw Things ({self.draw_things_host}) で4コマ漫画風の縦長挿絵を生成中 ({dt_model})...")
-        logger.info(f"[Draw Things: {self.draw_things_host} ({dt_model})] Generating 512x1024 4-panel manga illustration...")
+        logger.info(f"[Draw Things: {self.draw_things_host} ({dt_model})] Generating 768x1536 4-panel manga illustration...")
 
         url = f"{self.draw_things_host}/sdapi/v1/txt2img"
         payload = {
@@ -1882,11 +1882,13 @@ Based on the following Japanese science novel episode (structured into 4 scenes:
                 "sad, frowning, serious face, stern expression, solemn, expressionless, angry, worried, crying, gloomy face, "
                 "overexposed, washed out, faded, blown-out highlights, whiteout, low contrast, dark, gloomy, hat, cap, helmet"
             ),
-            "width": 512,
-            "height": 1024,
-            "steps": 16,
-            "guidance_scale": 4.0,
-            "sampler": "Euler A Trailing",
+            "model": os.getenv("DRAW_THINGS_MODEL", "flux_2_klein_4b_i8x.ckpt"),
+            "width": 768,
+            "height": 1536,
+            "steps": 4,
+            "guidance_scale": 1.0,
+            "sampler": "DDIM Trailing",
+            "shift": 3,
         }
         try:
             data = json.dumps(payload).encode("utf-8")

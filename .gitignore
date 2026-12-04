@@ -6,3 +6,6 @@ __pycache__/
 venv/
 preview_output.html
 .DS_Store
+
+# Claude 校閲に通らなかった原稿（公開しない）
+pending_review/

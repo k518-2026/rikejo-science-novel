@@ -704,6 +704,12 @@ class StudioRequestHandler(BaseHTTPRequestHandler):
                 today_str = datetime.now(JST).strftime("%Y-%m-%d")
                 safe_id = work["id"].replace("-", "_")
                 out_path = Path(f"content/{today_str}_{safe_id}.md")
+                from src.claude_reviewer import review_or_hold
+                reviewed = review_or_hold(full_md, out_path.stem, "rikejo", work=work, work_id=work["id"])
+                if reviewed is None:
+                    self._send_json({"success": False, "error": "Claude 校閲に通らなかった（pending_review/ に置いた）"}, 500)
+                    return
+                full_md = reviewed
                 out_path.parent.mkdir(parents=True, exist_ok=True)
                 out_path.write_text(full_md, encoding="utf-8")
 

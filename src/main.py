@@ -227,6 +227,11 @@ def replenish_stock_if_needed(
                 today_str = datetime.now(JST).strftime("%Y-%m-%d")
                 safe_id = work["id"].replace("-", "_")
                 out_path = Path(f"content/{today_str}_{safe_id}.md")
+                from src.claude_reviewer import review_or_hold
+                reviewed = review_or_hold(full_md, out_path.stem, "rikejo", work=work, work_id=work["id"])
+                if reviewed is None:
+                    continue
+                full_md = reviewed
                 out_path.parent.mkdir(parents=True, exist_ok=True)
                 out_path.write_text(full_md, encoding="utf-8")
                 generated_assets.append(out_path)
@@ -381,6 +386,8 @@ def main():
     # Batch stock mode
     if args.stock_count > 0:
         from src.site_builder import build_github_pages
+        from src.claude_reviewer import require_api_key, review_or_hold
+        require_api_key()
         conn = generator.check_connection()
         if not conn.get("online"):
             logger.error(f"Cannot reach Mac mini Ollama server at {config.ollama_host}: {conn.get('error')}")
@@ -406,6 +413,10 @@ def main():
             today_str = datetime.now(JST).strftime("%Y-%m-%d")
             safe_id = work["id"].replace("-", "_")
             out_path = Path(f"content/{today_str}_{safe_id}.md")
+            reviewed = review_or_hold(full_md, out_path.stem, "rikejo", work=work, work_id=work["id"])
+            if reviewed is None:
+                continue
+            full_md = reviewed
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(full_md, encoding="utf-8")
             generated_files.append(out_path)

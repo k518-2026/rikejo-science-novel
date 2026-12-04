@@ -449,6 +449,11 @@ def run_node_specific_writer(
             )
             safe_id = work["id"].replace("-", "_")
             out_path = Path(f"content/{today_str}_{safe_id}.md")
+            from src.claude_reviewer import review_or_hold
+            reviewed = review_or_hold(full_md, out_path.stem, "rikejo", work=work, work_id=work["id"])
+            if reviewed is None:
+                continue
+            full_md = reviewed
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(full_md, encoding="utf-8")
 
@@ -594,6 +599,11 @@ def run_alternating_startup_queue(
             actual_writer = generator.last_used_node or preferred_writer
             safe_id = work["id"].replace("-", "_")
             out_path = Path(f"content/{today_str}_{safe_id}.md")
+            from src.claude_reviewer import review_or_hold
+            reviewed = review_or_hold(full_md, out_path.stem, "rikejo", work=work, work_id=work["id"])
+            if reviewed is None:
+                continue
+            full_md = reviewed
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(full_md, encoding="utf-8")
 

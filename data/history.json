@@ -816,5 +816,20 @@
       "Schönheinz, H. (1975). G. Strang / G. J. Fix, An Analysis of the Finite Element Method. (Series in Automatic Computation. XIV + 306 S. m. Fig. Englewood Clifs, N. J. 1973. Prentice‐Hall, Inc.. *ZAMM - Journal of Applied Mathematics and Mechanics / Zeitschrift für Angewandte Mathematik und Mechanik*, 55(11), 696-697. [https://doi.org/10.1002/zamm.19750551121](https://doi.org/10.1002/zamm.19750551121)",
       "Belytschko, T. (1989). The Finite Element Method: Linear Static and Dynamic Finite Element Analysis: Thomas J. R. Hughes. *Computer-Aided Civil and Infrastructure Engineering*, 4(3), 245-246. [https://doi.org/10.1111/j.1467-8667.1989.tb00025.x](https://doi.org/10.1111/j.1467-8667.1989.tb00025.x)"
     ]
+  },
+  {
+    "work_id": "ep56-targeted-protein-degradation-protac-chemical-biology",
+    "episode_num": 56,
+    "faculty": "薬学部・創薬生命科学科 ／ 創薬科学総合研究センター（生体機能分子・ケミカルバイオロジー研究室）",
+    "theme": "病気の原因タンパク質と細胞内ユビキチンE3リガーゼを二頭リガンドで結合させ、細胞本来の分解システム（プロテアソーム）で消去する標的タンパク質分解（PROTAC）の化学",
+    "episode_title": "細胞の掃除機を呼び寄せる魔法の分子――標的タンパク質分解（PROTAC）の化学",
+    "posted_at": "2026-12-05T11:39:00.315229+09:00",
+    "file_path": "content/2026-10-16_ep56_targeted_protein_degradation_protac_chemical_biology.md",
+    "status": "publish",
+    "references": [
+      "Sakamoto, K. M., Kim, K. B., Kumagai, A., Mercurio, F., Crews, C. M., Deshaies, R. J. (2001). Protacs: Chimeric molecules that target proteins to the Skp1–Cullin–F box complex for ubiquitination and degradation. *Proceedings of the National Academy of Sciences*, 98(15), 8554-8559. [https://doi.org/10.1073/pnas.141230798](https://doi.org/10.1073/pnas.141230798)",
+      "Bondeson, D. P., Mares, A., Smith, I. E. D., Ko, E., Campos, S., Miah, A. H., et al. (2015). Catalytic in vivo protein knockdown by small-molecule PROTACs. *Nature Chemical Biology*, 11(8), 611-617. [https://doi.org/10.1038/nchembio.1858](https://doi.org/10.1038/nchembio.1858)",
+      "Winter, G. E., Buckley, D. L., Paulk, J., Roberts, J. M., Souza, A., Dhe-Paganon, S., et al. (2015). Phthalimide conjugation as a strategy for in vivo target protein degradation. *Science*, 348(6241), 1376-1381. [https://doi.org/10.1126/science.aab1433](https://doi.org/10.1126/science.aab1433)"
+    ]
   }
 ]

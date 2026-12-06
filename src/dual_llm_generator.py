@@ -24,6 +24,9 @@ from src.doi_verifier import (
 
 logger = logging.getLogger(__name__)
 
+# 2026-12-06 利用者指示: 挿絵・4コマに文字を入れない（src/wordless.py）
+from src.wordless import wordless_prompt
+
 LOREBOOK_FILE = Path("data/lorebook.json")
 
 DIRECTOR_SYSTEM_PROMPT = """あなたは「構成作家（Director）」を務める科学・数理・情報ライトノベル専門のストーリーアーキテクト（Qwen 3.5 9B）です。
@@ -1872,7 +1875,7 @@ Based on the following Japanese science novel episode (structured into 4 scenes:
 
         url = f"{self.draw_things_host}/sdapi/v1/txt2img"
         payload = {
-            "prompt": en_prompt,
+            "prompt": wordless_prompt(en_prompt),
             "negative_prompt": (
                 "speech bubble, dialogue bubble, speech balloon, text, words, letters, kanji, chinese characters, japanese text, english text, typography, title, "
                 "font, calligraphy, signage, label, poster text, book text, fake letters, gibberish, runes, symbols, alphabet, numbers, subtitles, captions, "

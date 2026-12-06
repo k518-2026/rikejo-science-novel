@@ -1906,5 +1906,77 @@
     "url": "stories/ep154-stochastic-resonance-biomimetic-signal-processing-neurobiology.html",
     "image": "assets/images/ep154-stochastic-resonance-biomimetic-signal-processing-neurobiology.png",
     "char_count": 6697
+  },
+  {
+    "no": 160,
+    "work_id": "ep155-reinforcement-learning-multitask-optimization-pedagogy",
+    "title": "知の螺旋、共鳴するアルゴリズム――強化学習が導く「教え方」の教職課程研究への情熱",
+    "faculty": "情報工学・教育工学",
+    "field": "情報学・AI",
+    "theme": "強化学習（Reinforcement Learning）とマルチタスク学習の概念を、後輩指導を通じた「最適な教材作成・教授法」の最適化に落とし込む。",
+    "has_image": true,
+    "url": "stories/ep155-reinforcement-learning-multitask-optimization-pedagogy.html",
+    "image": "assets/images/ep155-reinforcement-learning-multitask-optimization-pedagogy.png",
+    "char_count": 6766
+  },
+  {
+    "no": 161,
+    "work_id": "ep156-ferrofluid-magnetohydrodynamics-rheology-mystery",
+    "title": "琥珀色の流体と磁場のワルツ――粘弾性の迷宮を解く数理の旋律",
+    "faculty": "工学・物理学（流体力学・材料科学）",
+    "field": "物理学・宇宙・光学",
+    "theme": "磁気流体力学（MHD）とレオロジー（Rheology）の複雑な相互作用によるマクロ・ミクロの挙動解析",
+    "has_image": true,
+    "url": "stories/ep156-ferrofluid-magnetohydrodynamics-rheology-mystery.html",
+    "image": "assets/images/ep156-ferrofluid-magnetohydrodynamics-rheology-mystery.png",
+    "char_count": 6699
+  },
+  {
+    "no": 162,
+    "work_id": "ep157-topological-insulator-quantum-hall-effect-physics",
+    "title": "境界を走る光の守護者――トポロジカル絶縁体と量子ホール効果が紡ぐ、知の旋律",
+    "faculty": "物理学・固体物理学",
+    "field": "物理学・宇宙・光学",
+    "theme": "トポロジカル絶縁体と量子ホール効果の境界事象",
+    "has_image": true,
+    "url": "stories/ep157-topological-insulator-quantum-hall-effect-physics.html",
+    "image": "assets/images/ep157-topological-insulator-quantum-hall-effect-physics.png",
+    "char_count": 6389
+  },
+  {
+    "no": 163,
+    "work_id": "ep158-fluid-dynamics-microfluidic-mixing-convection-physics",
+    "title": "渦の旋律と微細な攪拌――微細流体工学における対流と混合の物理",
+    "faculty": "工学・流体力学",
+    "field": "生命科学・バイオ・医学",
+    "theme": "レイノルズ数と微細領域での拡散、および乱流から層流への遷移過程の理解",
+    "has_image": true,
+    "url": "stories/ep158-fluid-dynamics-microfluidic-mixing-convection-physics.html",
+    "image": "assets/images/ep158-fluid-dynamics-microfluidic-mixing-convection-physics.png",
+    "char_count": 5828
+  },
+  {
+    "no": 164,
+    "work_id": "ep159-hydrodynamic-stabilization-active-matter-swarming-robotics",
+    "title": "群れの中の孤独な調律師――流体動力学とアクティブマターによる自律分散型ロボットの覚醒",
+    "faculty": "工学・物理学（ソフトマター・群れ行動）",
+    "field": "物理学・宇宙・光学",
+    "theme": "「個」の自由と「群れ」の秩序。挫折を糧にしたシステムの再構築。",
+    "has_image": true,
+    "url": "stories/ep159-hydrodynamic-stabilization-active-matter-swarming-robotics.html",
+    "image": "assets/images/ep159-hydrodynamic-stabilization-active-matter-swarming-robotics.png",
+    "char_count": 5933
+  },
+  {
+    "no": 165,
+    "work_id": "ep160-zero-knowledge-proofs-cryptography-pedagogy-mini-teacher",
+    "title": "秘密を抱いたまま, 真実を届ける――零知識証明の数式が紡ぐ「教える」ことの魔法",
+    "faculty": "情報学・教職課程（暗号理論と教育工学）",
+    "field": "数学・数理科学",
+    "theme": "信頼を構築する仕組み：数学的証明の誠実性と、次世代への知識継承",
+    "has_image": true,
+    "url": "stories/ep160-zero-knowledge-proofs-cryptography-pedagogy-mini-teacher.html",
+    "image": "assets/images/ep160-zero-knowledge-proofs-cryptography-pedagogy-mini-teacher.png",
+    "char_count": 6042
   }
 ]

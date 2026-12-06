@@ -831,5 +831,20 @@
       "Bondeson, D. P., Mares, A., Smith, I. E. D., Ko, E., Campos, S., Miah, A. H., et al. (2015). Catalytic in vivo protein knockdown by small-molecule PROTACs. *Nature Chemical Biology*, 11(8), 611-617. [https://doi.org/10.1038/nchembio.1858](https://doi.org/10.1038/nchembio.1858)",
       "Winter, G. E., Buckley, D. L., Paulk, J., Roberts, J. M., Souza, A., Dhe-Paganon, S., et al. (2015). Phthalimide conjugation as a strategy for in vivo target protein degradation. *Science*, 348(6241), 1376-1381. [https://doi.org/10.1126/science.aab1433](https://doi.org/10.1126/science.aab1433)"
     ]
+  },
+  {
+    "work_id": "ep57-optical-tweezers-laser-single-molecule-biophysics",
+    "episode_num": 57,
+    "faculty": "理学部・物理学科 ／ 統合生命科学研究所（生体ナノ物理・光量子バイオ研究室）",
+    "theme": "レーザー光の放射圧（勾配力）で微小粒子や生体分子を非接触で捕捉・操作する光ピンセット技術（2018年ノーベル物理学賞 アーサー・アシュキン）とキネシン分子モーターのピコニュートン力学",
+    "episode_title": "光の指先が触れる生命のモーター――光ピンセットと単一分子の力学",
+    "posted_at": "2026-12-06T10:52:48.597785+09:00",
+    "file_path": "content/2026-10-17_ep57_optical_tweezers_laser_single_molecule_biophysics.md",
+    "status": "publish",
+    "references": [
+      "Ashkin, A. (1970). Acceleration and Trapping of Particles by Radiation Pressure. *Physical Review Letters*, 24(4), 156-159. [https://doi.org/10.1103/physrevlett.24.156](https://doi.org/10.1103/physrevlett.24.156)",
+      "Ashkin, A., Dziedzic, J. M., Bjorkholm, J. E., Chu, S. (1986). Observation of a single-beam gradient force optical trap for dielectric particles. *Optics Letters*, 11(5), 288. [https://doi.org/10.1364/ol.11.000288](https://doi.org/10.1364/ol.11.000288)",
+      "Svoboda, K., Schmidt, C. F., Schnapp, B. J., Block, S. M. (1993). Direct observation of kinesin stepping by optical trapping interferometry. *Nature*, 365(6448), 721-727. [https://doi.org/10.1038/365721a0](https://doi.org/10.1038/365721a0)"
+    ]
   }
 ]

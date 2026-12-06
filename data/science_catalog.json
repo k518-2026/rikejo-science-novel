@@ -4051,5 +4051,155 @@
         "query": "rheological behavior of ferrofluids Science 2017"
       }
     ]
+  },
+  {
+    "id": "ep157-topological-insulator-quantum-hall-effect-physics",
+    "episode_num": 157,
+    "title": "境界に宿る不思議な守護者――トポロジカル絶縁体と量子ホール効果の文化祭共演",
+    "faculty": "物理学・固体物理学",
+    "protagonist": "白石 蓮（はくせき れん）",
+    "mentor": "神代 教授（かみしろ きょうじゅ）",
+    "theme": "トポロジカル絶縁体と量子ホール効果の境界事象",
+    "modern_tech": "トポロジカル材料工学と量子デバイスへの応用",
+    "summary": "文化祭の「最先端物理学展示」において、白石蓮は『トポロジカル絶縁体』の不思議な性質を展示する。しかし、他校の高度な半導体技術を誇るチームとの激しい競合が勃発。白石は、電子が特定のエネルギー状態（バンド構造）で「道」を見失わず運ばれる『境界の保護（Topological Protection）』によって、熱や不純物によるノイズに極めて強い耐性を持つ性質を表現するため、量子ホール効果の数学的モデルと実験装置のセットアップを構築する。神代教授の指導のもと、複雑なハミルトニアンの行列計算とトポロジカル数（トポロジカル・インデックス）が導き出す『絶対に外れない道』の美学を視覚化。他校チームとの技術競争の中で、白石は「理論と実験の極限での融合」を証明し、勝利を手にする。",
+    "crossref_queries": [
+      {
+        "label": "Miller Insulator",
+        "query": "Kane and Mele, Topological insulators, Physical Review Letters, 2005"
+      },
+      {
+        "label": "Quantum Hall Effect",
+        "query": "Tsui, Thouless, and Kohmoto, Fractional Quantum Hall Effect, Science, 1983"
+      },
+      {
+        "label": "Topological Surface State",
+        "query": "Zhang, Vishwanath, Topological Insulator, Nature Physics, 2009"
+      }
+    ]
+  },
+  {
+    "id": "ep158-fluid-dynamics-microfluidic-mixing-convection-physics",
+    "episode_num": 158,
+    "title": "渦の旋律と微細な攪拌――微細流体工学における対流と混合の物理",
+    "faculty": "工学・流体力学",
+    "protagonist": "星野 誠二 (Hoshino Seiji)",
+    "mentor": "葛藤 博士 (Kattoh Hakase)",
+    "theme": "レイノルズ数と微細領域での拡散、および乱流から層流への遷移過程の理解",
+    "modern_tech": "Microfluidic Mixing Devices & CFD Simulation",
+    "summary": "校内の「次世代飲料自動調合機」の試作において、極小の導管内で成分を混合させるための微細流体（Microfluidics）技術に課題が生じる。星野と、ライバル関係にある他校の工学部学生・結城は、層流（Laminar Flow）下での混合効率を問題を抱える。結城は「高出力で攪拌する」という単純な力学アプローチを主張し、反応速度を損なう一方で混合が不十分な結果を出す。星野はレイノルズ数（Reynolds Number）の極小領域において、受動的な混合構造（Passive Mixing Structures）や表面張力と対流の相互作用による「受動的混合」の原理を説き、複雑な流体ダイナミクスを提示する。対立する二人は、結城のモデルに星野の理論を加えることで、最も効率的に成分を混ぜる構造を導き出し、最終的にはライバルから共闘のパートナーへと変化し、完璧な調合を実現させる。",
+    "crossref_queries": [
+      {
+        "label": "Passive mixing in microfluidics",
+        "query": "microfluidic mixing passive structures Nature 2015"
+      },
+      {
+        "label": "Reynolds number and laminar flow transition",
+        "query": "laminar to turbulent flow transition Reynolds number Science 2018"
+      },
+      {
+        "label": "Convective transport in micro-scale fluids",
+        "query": "convective transport microfluidics PNAS 2020"
+      }
+    ]
+  },
+  {
+    "id": "ep159-hydrodynamic-stabilization-active-matter-swarming-robotics",
+    "episode_num": 159,
+    "title": "群れの中の孤独な調律師――流体動力学とアクティブマターによる自律分散型ロボットの覚醒",
+    "faculty": "工学・物理学（ソフトマター・群れ行動）",
+    "protagonist": "瀬戸 蓮 (Seto Ren)",
+    "mentor": "九条 麗華 (Kujo Reika)",
+    "theme": "「個」の自由と「群れ」の秩序。挫折を糧にしたシステムの再構築。",
+    "modern_tech": "アクティブマター（Active Matter）と流体動力学に基づく群れ行動アルゴリズム",
+    "summary": "落ちこぼれとして扱われ、自律ロボット開発プロジェクトから外された瀬戸蓮は、九条麗華の指導のもと、単一ロボットの高度な制御に執着し失敗した過去を克服する。彼は『個』の完璧な制御ではなく、『群れ』の中での相互作用（アクティブマター流体動力学）を用いた自律分散型ロボット群の挙動を再構築する。従来の手法では予測不能な密集状態での衝突や停滞（Jamming）を見事に回避し、最小限の信号で複雑な群れの動きを統制。挫折から得た「個より全体」の視点への転換が、競合チームの高度な計算制御を圧倒する。",
+    "crossref_queries": [
+      {
+        "label": "Active Matter dynamics",
+        "query": "R. Vicsek, 'Collective motion of self-propelled particles', PRL, 1986"
+      },
+      {
+        "label": "Hydrodynamic interactions in swarms",
+        "query": "T. Vicsek and R. Vicsek, 'Continuous-time random walks' or 'collective behavior', Nature, 2010s"
+      },
+      {
+        "label": "Jamming transition in active matter",
+        "query": "L. Reichhardt and C. Reichhardt, 'Active matter: Dynamics and topology', PNAS, 2010s"
+      }
+    ]
+  },
+  {
+    "id": "ep160-zero-knowledge-proofs-cryptography-pedagogy-mini-teacher",
+    "episode_num": 160,
+    "title": "「秘密」を守りながら証明する――零知識証明と暗号理論のミニ先生体験",
+    "faculty": "情報学・教職課程（暗号理論と教育工学）",
+    "protagonist": "瀬戸 蓮 (Seto Ren)",
+    "mentor": "神代 結衣 (Kamishiro Yui)",
+    "theme": "信頼を構築する仕組み：数学的証明の誠実性と、次世代への知識継承",
+    "modern_tech": "ゼロ知識証明 (Zero-Knowledge Proofs, ZKP) と分散型ID管理",
+    "summary": "第160話では「パターン8：後輩指導・ミニ先生体験」を採用。瀬戸蓮は、次年度の新人研究員（後輩）を指導する「ミニ先生」として、高度な暗号理論である『ゼロ知識証明（Zero-Knowledge Proofs）』を教える任務に就く。当初、後輩は『情報を開示せずに正解を証明する』という概念の抽象度が高すぎて挫折しそうになる。蓮は自身の過去の失敗を振り返り、ただ数式を導出するのではなく、物理的な「鍵と扉」のモデルや、グラフィカルな視覚化ツールを用いて、プロトコル（Schnorr署名など）を直感的に理解させるアプローチを。瀬戸はこの過程で、『教えることは学ぶことの再定義である』という教育工学的な気づきを得る。最終的に後輩は『知識の正当性』を数学的に裏付ける技術を習得し、蓮もまた、自身の研究成果を深く内省し、次世代への継承を見据えた「先生」としての成長を経験する。",
+    "crossref_queries": [
+      {
+        "label": "ZKP Fundamental Concept",
+        "query": "Groth16 zero-knowledge proof Nature 2020"
+      },
+      {
+        "label": "Schnorr Signature ZKP Relation",
+        "query": "Schnorr signature zero-knowledge proof Cryptography Journal 2018"
+      },
+      {
+        "label": "ZKP and Blockchains",
+        "query": "Zero-knowledge proofs for blockchain privacy Science 2021"
+      }
+    ]
+  },
+  {
+    "id": "ep161-spectroscopy-metabolic-flux-biochemical-pathway-mystery",
+    "episode_num": 161,
+    "title": "代謝の迷宮と酵素の影――分光分析とメタボリックフラックスによる細胞内「盗賊」の追跡",
+    "faculty": "生物情報科学・生化学",
+    "protagonist": "白石 蓮 (しらいし れん)",
+    "mentor": "神代 教授",
+    "theme": "代謝フラックス解析（Metabolic Flux Analysis）と分光学的アプローチによる異常細胞挙動の特定",
+    "modern_tech": "微量分光法、メタボリックフラックス解析、酵素反応速度論",
+    "summary": "放課後のラボで、特定の培養細胞が急激に異常代謝を起こし、検体の一部が「消失」する謎が発生。白石は、単なる汚染ではなく、特定の経路を通じた物質の流出を疑う。彼は、微量分光法を用いて酵素反応の中間生成物をリアルタイムで追跡し、メタボリックフラックス解析（代謝フラックス解析）の手法を応用することで、細胞内の「物質移動の経路（Flux）」を網羅的にモデル化する。複雑な生化学的ネットワークの中で、異常な経路がどの酵素によって媒介されているかを突き止める過程を、まるで犯罪現場の証拠収集のように描く。最終的に、特定の微生物による寄生的な代謝利用、つまり「細胞内の盗賊」の正体を物理・化学的数理モデルを用いて特定する名探偵的な解決へと導く。",
+    "crossref_queries": [
+      {
+        "label": "Metabolic Flux Analysis",
+        "query": "Metabolic Flux Analysis and enzyme kinetics in Nature 2015"
+      },
+      {
+        "label": "Spectroscopic detection of metabolites",
+        "query": "Spectroscopic detection of cellular metabolism in Science 2018"
+      },
+      {
+        "label": "Flux balance analysis model",
+        "query": "Flux Balance Analysis (FBA) for metabolic pathways in PNAS 2012"
+      }
+    ]
+  },
+  {
+    "id": "ep162-persistent-homotopy-classification-topological-data-analysis-campus-battle",
+    "episode_num": 162,
+    "title": "幾何学の系譜――トポロジカルデータ解析(TDA)とホモトピー分類による文化祭バトル",
+    "faculty": "数学・情報工学（トポロジカルデータ解析）",
+    "protagonist": "白鳥 蓮（はしろ れん）",
+    "mentor": "真田 司（さなだ つかさ）",
+    "theme": "高次元データの「形」を捉えるトポロジカルデータ解析(TDA)とホモトピー群の概念を用いた、複雑な系における構造抽出。",
+    "modern_tech": "Persistent Homology, Mapper Algorithm, Topological Data Analysis (TDA)",
+    "summary": "文化祭のメイン会場で「未来予測の可視化」をテーマにした展示バトルが開催される。白鳥蓮は、高次元データに潜む幾何学的な構造（穴や連結性）を捉える『トポロジカルデータ解析(TDA)』を用いて、文化祭来場者の動線や混雑状況をリアルタイムで「形状」として可視化する展示を行う。対戦相手は隣のブースでは、深層学習を用いた従来の予測モデルを示す。蓮はホモトピー群の概念を導入し、データのノイズに対する堅牢性を数学的に証明しながら、多次元的な『構造』の本質を見抜くTDAの優位性をアピールする。熱狂する観客の前で、複雑なデータセットから「意味のある形状」を抽出する美学を提示し、技術的勝利と教育的な感動の両立を目指す。",
+    "crossref_queries": [
+      {
+        "label": "Persistent Homology",
+        "query": "Edelsbrunner and Harer Persistent Homology Nature 2013"
+      },
+      {
+        "label": "Mapper Algorithm",
+        "query": "Singh et al. Mapper algorithm Science 2007"
+      },
+      {
+        "label": "Topological Data Analysis",
+        "query": "Carlsson and Horak Topological Data Analysis PNAS 2012"
+      }
+    ]
   }
 ]

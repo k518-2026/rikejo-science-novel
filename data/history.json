@@ -846,5 +846,20 @@
       "Ashkin, A., Dziedzic, J. M., Bjorkholm, J. E., Chu, S. (1986). Observation of a single-beam gradient force optical trap for dielectric particles. *Optics Letters*, 11(5), 288. [https://doi.org/10.1364/ol.11.000288](https://doi.org/10.1364/ol.11.000288)",
       "Svoboda, K., Schmidt, C. F., Schnapp, B. J., Block, S. M. (1993). Direct observation of kinesin stepping by optical trapping interferometry. *Nature*, 365(6448), 721-727. [https://doi.org/10.1038/365721a0](https://doi.org/10.1038/365721a0)"
     ]
+  },
+  {
+    "work_id": "ep58-deep-sea-hydrothermal-vent-origin-of-life-geochemistry",
+    "episode_num": 58,
+    "faculty": "理学部・地球惑星環境学科 ／ 海洋研究開発機構連携（深海熱水系・地球生命起源研究室）",
+    "theme": "深海底のアルカリ熱水噴出孔における蛇紋岩化反応、鉱物微細孔によるプロトン濃度勾配と初期生命代謝（逆TCA回路）の起源",
+    "episode_title": "深海のチムニーが灯した最初の命――熱水噴出孔と地球化学の記憶",
+    "posted_at": "2026-12-07T11:02:24.845199+09:00",
+    "file_path": "content/2026-10-17_ep58_deep_sea_hydrothermal_vent_origin_of_life_geochemistry.md",
+    "status": "publish",
+    "references": [
+      "Corliss, J. B., Dymond, J., Gordon, L. I., Edmond, J. M., von Herzen, R. P., Ballard, R. D., et al. (1979). Submarine Thermal Springs on the Galápagos Rift. *Science*, 203(4385), 1073-1083. [https://doi.org/10.1126/science.203.4385.1073](https://doi.org/10.1126/science.203.4385.1073)",
+      "Martin, W., Russell, M. J. (2003). On the origins of cells: a hypothesis for the evolutionary transitions from abiotic geochemistry to chemoautotrophic prokaryotes, and from prokaryotes to nucleated cells. *Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences*, 358(1429), 59-85. [https://doi.org/10.1098/rstb.2002.1183](https://doi.org/10.1098/rstb.2002.1183)",
+      "Wächtershäuser, G. (1992). Groundworks for an evolutionary biochemistry: The iron-sulphur world. *Progress in Biophysics and Molecular Biology*, 58(2), 85-201. [https://doi.org/10.1016/0079-6107(92)90022-x](https://doi.org/10.1016/0079-6107(92)"
+    ]
   }
 ]

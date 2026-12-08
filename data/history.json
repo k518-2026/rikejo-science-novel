@@ -861,5 +861,20 @@
       "Martin, W., Russell, M. J. (2003). On the origins of cells: a hypothesis for the evolutionary transitions from abiotic geochemistry to chemoautotrophic prokaryotes, and from prokaryotes to nucleated cells. *Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences*, 358(1429), 59-85. [https://doi.org/10.1098/rstb.2002.1183](https://doi.org/10.1098/rstb.2002.1183)",
       "Wächtershäuser, G. (1992). Groundworks for an evolutionary biochemistry: The iron-sulphur world. *Progress in Biophysics and Molecular Biology*, 58(2), 85-201. [https://doi.org/10.1016/0079-6107(92)90022-x](https://doi.org/10.1016/0079-6107(92)"
     ]
+  },
+  {
+    "work_id": "ep59-random-walk-brownian-motion-stochastic-calculus",
+    "episode_num": 59,
+    "faculty": "理学部・数学科 ／ 大学院数理科学研究科（確率論・確率解析研究室）",
+    "theme": "ランダムウォークの極限としてのブラウン運動、伊藤清の確率積分・伊藤の公式（確率微積分 / ガウス賞）、偶然と拡散現象の数理",
+    "episode_title": "酔っぱらいの足跡が描く宇宙の法則――ランダムウォークと確率微積分の数学",
+    "posted_at": "2026-12-08T15:53:25.821145+09:00",
+    "file_path": "content/2026-10-17_ep59_random_walk_brownian_motion_stochastic_calculus.md",
+    "status": "publish",
+    "references": [
+      "Einstein, A. (1905). Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen. *Annalen der Physik*, 322(8), 549-560. [https://doi.org/10.1002/andp.19053220806](https://doi.org/10.1002/andp.19053220806)",
+      "Ito, K. (1951). On stochastic differential equations. *Memoirs of the American Mathematical Society*, 0(4). [https://doi.org/10.1090/memo/0004](https://doi.org/10.1090/memo/0004)",
+      "Lawler, G. F., Schramm, O., Werner, W. (2004). Conformal invariance of planar loop-erased random walks and uniform spanning trees. *The Annals of Probability*, 32(1B), 939-995. [https://doi.org/10.1214/aop/1079021469](https://doi.org/10.1214/aop/1079021469)"
+    ]
   }
 ]

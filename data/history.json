@@ -891,5 +891,20 @@
       "Anderson, C. D. (1933). The Positive Electron. *Physical Review*, 43(6), 491-494. [https://doi.org/10.1103/physrev.43.491](https://doi.org/10.1103/physrev.43.491)",
       "Blackett, P. M. S., Occhialini, G. P. S. (1933). Some photographs of the tracks of penetrating radiation. *Proceedings of the Royal Society of London. Series A, Containing Papers of a Mathematical and Physical Character*, 139(839), 699-726. [https://doi.org/10.1098/rspa.1933.0048](https://doi.org/10.1098/rspa.1933.0048)"
     ]
+  },
+  {
+    "work_id": "ep61-gravitational-lensing-dark-matter-astrophysics",
+    "episode_num": 61,
+    "faculty": "理学部・天文学科 ／ 宇宙理論・重力天文学研究室",
+    "theme": "アインシュタインの一般相対性理論に基づく重力レンズ効果（アインシュタインリング、多重像、タイムディレイ）と、光を発しない暗黒物質（ダークマター）の重力ポテンシャルマッピング",
+    "episode_title": "時空が織り交ぜる虹色のリング――重力レンズ効果から見える宇宙の姿と、未来への教鞭",
+    "posted_at": "2026-12-10T17:59:56.712755+09:00",
+    "file_path": "content/2026-10-17_ep61_gravitational_lensing_dark_matter_astrophysics.md",
+    "status": "publish",
+    "references": [
+      "Walsh∗, D., Carswell†, R. F., Weymann‡, R. J. (1979). 0957 + 561 A, B: twin quasistellar objects or gravitational lens?. *Nature*, 279(5712), 381-384. [https://doi.org/10.1038/279381a0](https://doi.org/10.1038/279381a0)",
+      "Refsdal, S. (1964). On the Possibility of Determining Hubble's Parameter and the Masses of Galaxies from the Gravitational Lens Effect. *Monthly Notices of the Royal Astronomical Society*, 128(4), 307-310. [https://doi.org/10.1093/mnras/128.4.307](https://doi.org/10.1093/mnras/128.4.307)",
+      "Clowe, D., Bradač, M., Gonzalez, A. H., Markevitch, M., Randall, S. W., Jones, C., et al. (2006). A Direct Empirical Proof of the Existence of Dark Matter. *The Astrophysical Journal*, 648(2), L109-L113. [https://doi.org/10.1086/508162](https://doi.org/10.1086/508162)"
+    ]
   }
 ]

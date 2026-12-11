@@ -906,5 +906,19 @@
       "Refsdal, S. (1964). On the Possibility of Determining Hubble's Parameter and the Masses of Galaxies from the Gravitational Lens Effect. *Monthly Notices of the Royal Astronomical Society*, 128(4), 307-310. [https://doi.org/10.1093/mnras/128.4.307](https://doi.org/10.1093/mnras/128.4.307)",
       "Clowe, D., Bradač, M., Gonzalez, A. H., Markevitch, M., Randall, S. W., Jones, C., et al. (2006). A Direct Empirical Proof of the Existence of Dark Matter. *The Astrophysical Journal*, 648(2), L109-L113. [https://doi.org/10.1086/508162](https://doi.org/10.1086/508162)"
     ]
+  },
+  {
+    "work_id": "ep62-supercritical-fluid-green-chemistry-materials",
+    "episode_num": 62,
+    "faculty": "工学部・応用化学科 ／ 高圧力熱力学・先端グリーンプロセス研究室",
+    "theme": "気体と液体の区別がなくなる臨界点（臨界温度・臨界圧力）と超臨界流体（超臨界二酸化炭素・超臨界水）の特異な溶解力、環境調和型グリーン抽出・ナノ粒子合成",
+    "episode_title": "気体と液体の境界が溶け合う場所――超臨界流体とグリーンケミストリー",
+    "posted_at": "2026-12-11T19:36:21.321346+09:00",
+    "file_path": "content/2026-10-17_ep62_supercritical_fluid_green_chemistry_materials.md",
+    "status": "publish",
+    "references": [
+      "Gross, J. (2009). A density functional theory for vapor-liquid interfaces using the PCP-SAFT equation of state. *The Journal of Chemical Physics*, 131(20). [https://doi.org/10.1063/1.3263124](https://doi.org/10.1063/1.3263124)",
+      "Eckert, C. A., Knutson, B. L., Debenedetti, P. G. (1996). Supercritical fluids as solvents for chemical and materials processing. *Nature*, 383(6598), 313-318. [https://doi.org/10.1038/383313a0](https://doi.org/10.1038/383313a0)"
+    ]
   }
 ]

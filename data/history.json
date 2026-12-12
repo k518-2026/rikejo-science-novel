@@ -920,5 +920,20 @@
       "Gross, J. (2009). A density functional theory for vapor-liquid interfaces using the PCP-SAFT equation of state. *The Journal of Chemical Physics*, 131(20). [https://doi.org/10.1063/1.3263124](https://doi.org/10.1063/1.3263124)",
       "Eckert, C. A., Knutson, B. L., Debenedetti, P. G. (1996). Supercritical fluids as solvents for chemical and materials processing. *Nature*, 383(6598), 313-318. [https://doi.org/10.1038/383313a0](https://doi.org/10.1038/383313a0)"
     ]
+  },
+  {
+    "work_id": "ep63-epigenetics-dna-methylation-chromatin-biology",
+    "episode_num": 63,
+    "faculty": "理学部・生物学科 ／ ゲノム機能構造・エピゲノム分子生物学研究室",
+    "theme": "DNAの塩基配列を変えずに遺伝子の働きをオン・オフするDNAメチル化やヒストン化学修飾（エピジェネティクス）と、分化細胞のリプログラミング（iPS細胞）",
+    "episode_title": "塩基配列の向こうに灯るスイッチ――エピジェネティクスと運命の分子生物学",
+    "posted_at": "2026-12-12T19:43:32.999035+09:00",
+    "file_path": "content/2026-10-17_ep63_epigenetics_dna_methylation_chromatin_biology.md",
+    "status": "publish",
+    "references": [
+      "Takahashi, K., Yamanaka, S. (2006). Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors. *Cell*, 126(4), 663-676. [https://doi.org/10.1016/j.cell.2006.07.024](https://doi.org/10.1016/j.cell.2006.07.024)",
+      "Bird, A. P. (1980). DNA methylation and the frequency of CpG in animal DNA. *Nucleic Acids Research*, 8(7), 1499-1504. [https://doi.org/10.1093/nar/8.7.1499](https://doi.org/10.1093/nar/8.7.1499)",
+      "Holliday, R., Pugh, J. E. (1975). DNA Modification Mechanisms and Gene Activity During Development. *Science*, 187(4173), 226-232. [https://doi.org/10.1126/science.187.4173.226](https://doi.org/10.1126/science.187.4173.226)"
+    ]
   }
 ]

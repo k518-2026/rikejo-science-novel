@@ -950,5 +950,20 @@
       "Bloom, B. J., Nicholson, T. L., Williams, J. R., Campbell, S. L., Bishof, M., Zhang, X., et al. (2014). An optical lattice clock with accuracy and stability at the 10−18 level. *Nature*, 506(7486), 71-75. [https://doi.org/10.1038/nature12941](https://doi.org/10.1038/nature12941)",
       "Takamoto, M., Ushijima, I., Ohmae, N., Yahagi, T., Kokado, K., Shinkai, H., et al. (2020). Test of general relativity by a pair of transportable optical lattice clocks. *Nature Photonics*, 14(7), 411-415. [https://doi.org/10.1038/s41566-020-0619-8](https://doi.org/10.1038/s41566-020-0619-8)"
     ]
+  },
+  {
+    "work_id": "ep65-dna-computing-molecular-automata-biomath",
+    "episode_num": 65,
+    "faculty": "情報理工学部・数理情報工学科 ／ 先端ナノバイオ情報学研究室（分子計算機科学・DNAナノシステム）",
+    "theme": "シリコン半導体ではなくDNA分子の自己集合とハイブリダイゼーションを利用した超並列分子計算、DNAストランドディスプレイスメント（鎖置換反応）による論理ゲート、生体適合型分子オートマトン",
+    "episode_title": "試験管で巡る最短ルート――DNA分子コンピューティングと自律型ナノオートマトン",
+    "posted_at": "2026-12-14T18:08:34.135904+09:00",
+    "file_path": "content/2026-10-18_ep65_dna_computing_molecular_automata_biomath.md",
+    "status": "publish",
+    "references": [
+      "Adleman, L. M. (1994). Molecular Computation of Solutions to Combinatorial Problems. *Science*, 266(5187), 1021-1024. [https://doi.org/10.1126/science.7973651](https://doi.org/10.1126/science.7973651)",
+      "Qian, L., Winfree, E. (2011). Scaling Up Digital Circuit Computation with DNA Strand Displacement Cascades. *Science*, 332(6034), 1196-1201. [https://doi.org/10.1126/science.1200520](https://doi.org/10.1126/science.1200520)",
+      "Benenson, Y., Paz-Elizur, T., Adar, R., Keinan, E., Livneh, Z., Shapiro, E. (2001). Programmable and autonomous computing machine made of biomolecules. *Nature*, 414(6862), 430-434. [https://doi.org/10.1038/35106533](https://doi.org/10.1038/35106533)"
+    ]
   }
 ]

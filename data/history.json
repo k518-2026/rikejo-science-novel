@@ -980,5 +980,20 @@
       "Haneda, Y., Okada, M., Suganuma, Y., Kitamura, T. (2020). A full sequence of the Matuyama–Brunhes geomagnetic reversal in the Chiba composite section, Central Japan. *Progress in Earth and Planetary Science*, 7(1). [https://doi.org/10.1186/s40645-020-00354-y](https://doi.org/10.1186/s40645-020-00354-y)",
       "Glatzmaiers, G. A., Roberts, P. H. (1995). A three-dimensional self-consistent computer simulation of a geomagnetic field reversal. *Nature*, 377(6546), 203-209. [https://doi.org/10.1038/377203a0](https://doi.org/10.1038/377203a0)"
     ]
+  },
+  {
+    "work_id": "ep67-metal-organic-frameworks-porous-materials",
+    "episode_num": 67,
+    "faculty": "理学部・化学科 ／ ナノ錯体物性・多孔性材料化学研究室",
+    "theme": "金属イオンと有機配位子の自己組織化によって無数のナノ細孔（ジャングルジム構造）を組み上げる金属有機構造体（MOF/PCP）の設計と、気体貯蔵・二酸化炭素吸着・空気中からの水分回収",
+    "episode_title": "スプーン一杯に広がるサッカー場――金属有機構造体（MOF/PCP）とナノ細孔の化学",
+    "posted_at": "2026-12-17T10:35:13.177551+09:00",
+    "file_path": "content/2026-10-18_ep67_metal_organic_frameworks_porous_materials.md",
+    "status": "publish",
+    "references": [
+      "Li, H., Eddaoudi, M., O'Keeffe, M., Yaghi, O. M. (1999). Design and synthesis of an exceptionally stable and highly porous metal-organic framework. *Nature*, 402(6759), 276-279. [https://doi.org/10.1038/46248](https://doi.org/10.1038/46248)",
+      "Kitagawa, S., Kitaura, R., Noro, S. (2004). Functional Porous Coordination Polymers. *Angewandte Chemie International Edition*, 43(18), 2334-2375. [https://doi.org/10.1002/anie.200300610](https://doi.org/10.1002/anie.200300610)",
+      "Férey, G., Mellot-Draznieks, C., Serre, C., Millange, F., Dutour, J., Surblé, S., et al. (2005). A Chromium Terephthalate-Based Solid with Unusually Large Pore Volumes and Surface Area. *Science*, 309(5743), 2040-2042. [https://doi.org/10.1126/science.1116275](https://doi.org/10.1126/science.1116275)"
+    ]
   }
 ]

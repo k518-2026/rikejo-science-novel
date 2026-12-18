@@ -1010,5 +1010,20 @@
       "Curry, J. A., Schramm, J. L., Ebert, E. E. (1995). Sea Ice-Albedo Climate Feedback Mechanism. *Journal of Climate*, 8(2), 240-247. [https://doi.org/10.1175/1520-0442(1995)008<0240:siacfm>2.0.co;2](https://doi.org/10.1175/1520-0442(1995)",
       "Perovich, D. K., Richter‐Menge, J. A., Jones, K. F., Light, B. (2008). Sunlight, water, and ice: Extreme Arctic sea ice melt during the summer of 2007. *Geophysical Research Letters*, 35(11). [https://doi.org/10.1029/2008gl034007](https://doi.org/10.1029/2008gl034007)"
     ]
+  },
+  {
+    "work_id": "ep69-prime-numbers-bounded-gaps-analytic-number-theory",
+    "episode_num": 69,
+    "faculty": "理学部・数学科 ／ 数理科学研究室（解析的数論・代数的整数論）",
+    "theme": "素数は無限に存在しランダムに見えながらも、素数の中に任意の長さの等差数列が存在する（グリーン・タオの定理）ことや、隣り合う素数の間隔が有限の幅で無限に続く（素数の有界間隔定理・張益唐・メイナード）という数論の奇跡",
+    "episode_title": "Green-Tao の定理、張益唐教授の発見、Mayard 法の奇跡が織りなす青春方程式",
+    "posted_at": "2026-12-19T08:52:33.415253+09:00",
+    "file_path": "content/2026-10-18_ep69_prime_numbers_bounded_gaps_analytic_number_theory.md",
+    "status": "publish",
+    "references": [
+      "Green, B., Tao, T. (2008). The primes contain arbitrarily long arithmetic progressions. *Annals of Mathematics*, 167(2), 481-547. [https://doi.org/10.4007/annals.2008.167.481](https://doi.org/10.4007/annals.2008.167.481)",
+      "Zhang, Y. (2014). Bounded gaps between primes. *Annals of Mathematics*, 179(3), 1121-1174. [https://doi.org/10.4007/annals.2014.179.3.7](https://doi.org/10.4007/annals.2014.179.3.7)",
+      "Maynard, J. (2015). Small gaps between primes. *Annals of Mathematics*, 383-413. [https://doi.org/10.4007/annals.2015.181.1.7](https://doi.org/10.4007/annals.2015.181.1.7)"
+    ]
   }
 ]

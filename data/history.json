@@ -1025,5 +1025,20 @@
       "Zhang, Y. (2014). Bounded gaps between primes. *Annals of Mathematics*, 179(3), 1121-1174. [https://doi.org/10.4007/annals.2014.179.3.7](https://doi.org/10.4007/annals.2014.179.3.7)",
       "Maynard, J. (2015). Small gaps between primes. *Annals of Mathematics*, 383-413. [https://doi.org/10.4007/annals.2015.181.1.7](https://doi.org/10.4007/annals.2015.181.1.7)"
     ]
+  },
+  {
+    "work_id": "ep70-graph-isomorphism-complexity-quasipolynomial",
+    "episode_num": 70,
+    "faculty": "理学部・情報科学科 ／ 計算理論・アルゴリズム構造研究室",
+    "theme": "一見まったく異なる頂点と辺の結びつきが同じ形状（同型）であるかを判定する「グラフ同型問題（GI）」と、Babaiによる準多項式時間アルゴリズム、NP中間問題の深淵",
+    "episode_title": "見かけが違っても同じ構造――グラフ同型問題と計算複雑性の迷宮",
+    "posted_at": "2026-12-20T08:28:09.061787+09:00",
+    "file_path": "content/2026-10-19_ep70_graph_isomorphism_complexity_quasipolynomial.md",
+    "status": "publish",
+    "references": [
+      "Babai, L. (2016). Graph isomorphism in quasipolynomial time [extended abstract]. *Proceedings of the forty-eighth annual ACM symposium on Theory of Computing*, 684-697. [https://doi.org/10.1145/2897518.2897542](https://doi.org/10.1145/2897518.2897542)",
+      "Luks, E. M. (1982). Isomorphism of graphs of bounded valence can be tested in polynomial time. *Journal of Computer and System Sciences*, 25(1), 42-65. [https://doi.org/10.1016/0022-0000(82)90009-5](https://doi.org/10.1016/0022-0000(82)",
+      "Grohe, M. (2017). Descriptive Complexity, Canonisation, and Definable Graph Structure Theory. *Cambridge University Press*. [https://doi.org/10.1017/9781139028868](https://doi.org/10.1017/9781139028868)"
+    ]
   }
 ]

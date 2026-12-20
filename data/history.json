@@ -1040,5 +1040,20 @@
       "Luks, E. M. (1982). Isomorphism of graphs of bounded valence can be tested in polynomial time. *Journal of Computer and System Sciences*, 25(1), 42-65. [https://doi.org/10.1016/0022-0000(82)90009-5](https://doi.org/10.1016/0022-0000(82)",
       "Grohe, M. (2017). Descriptive Complexity, Canonisation, and Definable Graph Structure Theory. *Cambridge University Press*. [https://doi.org/10.1017/9781139028868](https://doi.org/10.1017/9781139028868)"
     ]
+  },
+  {
+    "work_id": "ep71-quantum-dots-nanocrystals-colloidal-chemistry",
+    "episode_num": 71,
+    "faculty": "理学部・化学科 ／ 先端無機材料化学・ナノ物性制御研究室",
+    "theme": "数ナノメートルの半導体結晶内部で電子が閉じ込められる「量子閉じ込め効果」により、粒子のサイズを変えるだけで発光色を自在に制御できる量子ドット（ノーベル化学賞2023）",
+    "episode_title": "大きさが色を決めるナノの魔法――量子ドットが織りなす虹色の方程式",
+    "posted_at": "2026-12-21T08:49:22.791439+09:00",
+    "file_path": "content/2026-10-19_ep71_quantum_dots_nanocrystals_colloidal_chemistry.md",
+    "status": "publish",
+    "references": [
+      "Ekimov, A. I., Onushchenko, A. A. (2023). Quantum Size Effect in Three-Dimensional Microscopic Semiconductor Crystals. *JETP Letters*, 118(S1), S15-S17. [https://doi.org/10.1134/s0021364023130040](https://doi.org/10.1134/s0021364023130040)",
+      "Murray, C. B., Norris, D. J., Bawendi, M. G. (1993). Synthesis and characterization of nearly monodisperse CdE (E = sulfur, selenium, tellurium) semiconductor nanocrystallites. *Journal of the American Chemical Society*, 115(19), 8706-8715. [https://doi.org/10.1021/ja00072a025](https://doi.org/10.1021/ja00072a025)",
+      "Kagan, C. R., Lifshitz, E., Sargent, E. H., Talapin, D. V. (2016). Building devices from colloidal quantum dots. *Science*, 353(6302). [https://doi.org/10.1126/science.aac5523](https://doi.org/10.1126/science.aac5523)"
+    ]
   }
 ]

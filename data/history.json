@@ -1055,5 +1055,19 @@
       "Murray, C. B., Norris, D. J., Bawendi, M. G. (1993). Synthesis and characterization of nearly monodisperse CdE (E = sulfur, selenium, tellurium) semiconductor nanocrystallites. *Journal of the American Chemical Society*, 115(19), 8706-8715. [https://doi.org/10.1021/ja00072a025](https://doi.org/10.1021/ja00072a025)",
       "Kagan, C. R., Lifshitz, E., Sargent, E. H., Talapin, D. V. (2016). Building devices from colloidal quantum dots. *Science*, 353(6302). [https://doi.org/10.1126/science.aac5523](https://doi.org/10.1126/science.aac5523)"
     ]
+  },
+  {
+    "work_id": "ep72-finite-field-cryptography-elliptic-curves-security",
+    "episode_num": 72,
+    "faculty": "理学部・数学科 ／ 情報数理科学研究室（代数幾何学・暗号理論）",
+    "theme": "有限体上の楕円曲線における加法演算（群構造）と離散対数問題の計算困難性を基盤とし、現代のインターネット通信やブロックチェーンを支える楕円曲線暗号（ECC）の数学",
+    "episode_title": "余りの魔法が織りなす安全の世界―楕円曲線の鍵と、次代を照らす「科学の灯」",
+    "posted_at": "2026-12-22T11:22:51.108879+09:00",
+    "file_path": "content/2026-10-19_ep72_finite_field_cryptography_elliptic_curves_security.md",
+    "status": "publish",
+    "references": [
+      "Hankerson, D., Menezes, A. (2011). Koblitz Elliptic Curves. *Encyclopedia of Cryptography and Security*, 705-706. [https://doi.org/10.1007/978-1-4419-5906-5_872](https://doi.org/10.1007/978-1-4419-5906-5_872)",
+      "Lang, S. (2002). Galois Theory. *Graduate Texts in Mathematics*, 261-332. [https://doi.org/10.1007/978-1-4613-0041-0_6](https://doi.org/10.1007/978-1-4613-0041-0_6)"
+    ]
   }
 ]

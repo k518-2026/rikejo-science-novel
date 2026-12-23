@@ -1069,5 +1069,20 @@
       "Hankerson, D., Menezes, A. (2011). Koblitz Elliptic Curves. *Encyclopedia of Cryptography and Security*, 705-706. [https://doi.org/10.1007/978-1-4419-5906-5_872](https://doi.org/10.1007/978-1-4419-5906-5_872)",
       "Lang, S. (2002). Galois Theory. *Graduate Texts in Mathematics*, 261-332. [https://doi.org/10.1007/978-1-4613-0041-0_6](https://doi.org/10.1007/978-1-4613-0041-0_6)"
     ]
+  },
+  {
+    "work_id": "ep73-quantum-sensing-diamond-nv-center",
+    "episode_num": 73,
+    "faculty": "理学部・物理学科 ／ 量子光学・ナノスピン物理研究室",
+    "theme": "ダイヤモンド結晶中の窒素-空孔中心（NVセンター）のスピン状態を光で検出し、細胞内や生体単一分子レベルの微小な磁場や温度変化を常温大気圧下で可視化する量子センシング",
+    "episode_title": "ダイヤモンドの傷が診る生体分子――NVセンターと極限量子センシング",
+    "posted_at": "2026-12-23T09:43:37.050511+09:00",
+    "file_path": "content/2026-10-20_ep73_quantum_sensing_diamond_nv_center.md",
+    "status": "publish",
+    "references": [
+      "Taylor, J. M., Cappellaro, P., Childress, L., Jiang, L., Budker, D., Hemmer, P. R., et al. (2008). High-sensitivity diamond magnetometer with nanoscale resolution. *Nature Physics*, 4(10), 810-816. [https://doi.org/10.1038/nphys1075](https://doi.org/10.1038/nphys1075)",
+      "Maze, J. R., Stanwix, P. L., Hodges, J. S., Hong, S., Taylor, J. M., Cappellaro, P., et al. (2008). Nanoscale magnetic sensing with an individual electronic spin in diamond. *Nature*, 455(7213), 644-647. [https://doi.org/10.1038/nature07279](https://doi.org/10.1038/nature07279)",
+      "Degen, C. L., Reinhard, F., Cappellaro, P. (2017). Quantum sensing. *Reviews of Modern Physics*, 89(3). [https://doi.org/10.1103/revmodphys.89.035002](https://doi.org/10.1103/revmodphys.89.035002)"
+    ]
   }
 ]

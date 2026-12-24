@@ -4201,5 +4201,80 @@
         "query": "Carlsson and Horak Topological Data Analysis PNAS 2012"
       }
     ]
+  },
+  {
+    "id": "ep163-active-matter-hydrodynamics-swarm-intelligence-rivalry",
+    "episode_num": 163,
+    "title": "群れの意思と流体の奔放さ――アクティブマター流体力学と群知能の共闘",
+    "faculty": "工学・物理学・情報科学（ロボティクス、流体動力学、分散型AI）",
+    "protagonist": "瀬戸 結衣 (物理学・ロボット工学志望)",
+    "mentor": "神代 博士 (理論物理学・流体力学の権威)",
+    "theme": "アクティブマター（Active Matter）と流体動力学の融合による群知能の制御。個別のエージェントの自律性と、集団としての秩序形成の相克。ライバルとの技術的対立から始まる共闘。",
+    "modern_tech": "アクティブマター理論、非平衡統計力学、多エージェント強化学習（MARL）",
+    "summary": "放課後サイエンス・キャンパスに突如現れた「異端の技術者」こと競合校のライバルたちが持ち込んだのは、高度な『アクティブマター（Active Matter）』制御技術を用いた自律分散型群ロボット。彼らは「個人の意志は不要。完璧な調和こそが秩序である」と主張し、物理的な介入によって既存のキャンパス内の自動配送システムを支配しようとする。結衣たちは神代博士の指導のもと、アクティブマター流体力学（Active Matter Hydrodynamics）を駆使した独自の分散型AIによる群知能モデルを構築。最初はライバルたちの「中央集権的・硬直的な制御」と、結衣たちの「環境適応型・動的バランス」という相反する理論で対立し、システムが予期せぬカオス的挙動を見せるが、最終的には『予測不可能な個の揺らぎ』を許容しながら共生するハイブリッドモデルへと昇華させ、共同でキャンパス全体の物流を最適化する。",
+    "crossref_queries": [
+      {
+        "label": "Active Matter Theory",
+        "query": "active matter hydrodynamics swarm intelligence Nature 2019"
+      },
+      {
+        "label": "Non-equilibrium Statistical Mechanics",
+        "query": "non-equilibrium statistical mechanics active particles review Science 2021"
+      },
+      {
+        "label": "Multi-Agent Reinforcement Learning",
+        "query": "multi-agent reinforcement learning swarm robotics PNAS 2022"
+      }
+    ]
+  },
+  {
+    "id": "ep164-phononic-crystal-metamaterial-thermal-management-failure",
+    "episode_num": 164,
+    "title": "静寂の断熱―フォノニック結晶とメタマテリアルによる熱管理の再起",
+    "faculty": "物理学・材料工学（固体物理学）",
+    "protagonist": "瀬戸 蓮 (Seto Ren)",
+    "mentor": "神崎 教授 (Professor Kanzaki)",
+    "theme": "挫折からの技術的覚醒と、振動と熱の相関理論による再構築",
+    "modern_tech": "フォノニック結晶 (Phononic Crystals) と 熱エネルギー変換メタマテリアル",
+    "summary": "瀬戸は文化祭の巨大な加熱装置実験で大失敗し、部活動の脱落者として「無能」と揶揄される。しかし彼は熱伝導を「音（フォノン）」の散乱理論から再定義する。結晶構造に周期的な欠陥を設計した『フォノニック結晶』を用いて、特定の周波数帯域の振動を遮断し、熱エネルギーを制御するメタマテリアル開発に没頭する。周囲の期待を裏切り、予期せぬ高効率な熱管理システムを実現し、かつての嘲笑を技術的な感動へと変える逆転劇。",
+    "crossref_queries": [
+      {
+        "label": "Phononic Crystal Basics",
+        "query": "Phononic Crystals and Phonon Band Gap structure, Nature Materials, 2010"
+      },
+      {
+        "label": "Thermal Management Metamaterials",
+        "query": "Metamaterial-based thermal management for electronics, Journal of Applied Physics, 2018"
+      },
+      {
+        "label": "Heat Transport Control",
+        "query": "Control of heat transport in phononic crystals, Physical Review Letters (PRL), 2015"
+      }
+    ]
+  },
+  {
+    "id": "ep165-non-equilibrium-statistical-mechanics-active-matter-pedagogy",
+    "episode_num": 165,
+    "title": "秩序の産声と群れの意志――非平衡統計力学とアクティブマターによる『次世代ロボット』の指導術",
+    "faculty": "工学部・理学部（物理・情報）",
+    "protagonist": "白石 蓮 (Shiraishi Ren)",
+    "mentor": "神代 結衣 (Kamishiro Yui)",
+    "theme": "非平衡統計力学とアクティブマターの教育学的応用",
+    "modern_tech": "群知能（Swarm Intelligence）と自己組織化するソフトロボティクス",
+    "summary": "白石蓮は、後輩指導の授業で『自律分散型ロボットの群れ』を制御するための基礎理論として、非平衡統計力学（Non-equilibrium Statistical Mechanics）を用いることになった。しかし、単純な数式モデルでは実際のロボット群の挙動は予測できない。神代結衣のアドバイスを受け、蓮は「個」の自律的な動きと「群れ」としての創発的秩序を記述する『アクティブマター（Active Matter）』の概念を導入し、後輩たちに解説する。数式による厳密な推論から、物理的な実験でロボットが意志を持って動くかのような挙動を見せる瞬間、蓮は「正しい理解」と「自律的な発見」を両立させる指導術としての『ミニ先生』の醍醐味を悟る。複雑な現象をいかにして後輩に噛み砕いて教えるかという教育工学的な葛藤と、物理的真理への到達が交錯する。",
+    "crossref_queries": [
+      {
+        "label": "Nature 2017 Active Matter",
+        "query": "active matter self-organization Nature 2017"
+      },
+      {
+        "label": "Science 2019 Swarm Intelligence",
+        "query": "swarm intelligence robots behavior Science 2019"
+      },
+      {
+        "label": "PNAS 2021 Non-equilibrium Dynamics",
+        "query": "non-equilibrium statistical mechanics active matter PNAS"
+      }
+    ]
   }
 ]

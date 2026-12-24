@@ -1084,5 +1084,20 @@
       "Maze, J. R., Stanwix, P. L., Hodges, J. S., Hong, S., Taylor, J. M., Cappellaro, P., et al. (2008). Nanoscale magnetic sensing with an individual electronic spin in diamond. *Nature*, 455(7213), 644-647. [https://doi.org/10.1038/nature07279](https://doi.org/10.1038/nature07279)",
       "Degen, C. L., Reinhard, F., Cappellaro, P. (2017). Quantum sensing. *Reviews of Modern Physics*, 89(3). [https://doi.org/10.1103/revmodphys.89.035002](https://doi.org/10.1103/revmodphys.89.035002)"
     ]
+  },
+  {
+    "work_id": "ep74-atmospheric-photochemistry-ozone-hole-catalysis",
+    "episode_num": 74,
+    "faculty": "理学部・化学科 ／ 大気化学・環境光化学研究室",
+    "theme": "フロンガス（CFCs）から紫外線で遊離した塩素原子が触媒サイクルで何万個ものオゾンを分解する連鎖反応機構、南極上空の極成層圏雲（PSC）における不均一反応とオゾンホールの形成",
+    "episode_title": "極夜の成層圏が解いた塩素の連鎖――オゾン層破壊の光化学と地球の盾",
+    "posted_at": "2026-12-24T09:45:13.638589+09:00",
+    "file_path": "content/2026-10-20_ep74_atmospheric_photochemistry_ozone_hole_catalysis.md",
+    "status": "publish",
+    "references": [
+      "Molina, M. J., Rowland, F. S. (1974). Stratospheric sink for chlorofluoromethanes: chlorine atom-catalysed destruction of ozone. *Nature*, 249(5460), 810-812. [https://doi.org/10.1038/249810a0](https://doi.org/10.1038/249810a0)",
+      "Farman, J. C., Gardiner, B. G., Shanklin, J. D. (1985). Large losses of total ozone in Antarctica reveal seasonal ClOx/NOx interaction. *Nature*, 315(6016), 207-210. [https://doi.org/10.1038/315207a0](https://doi.org/10.1038/315207a0)",
+      "Solomon, S., Garcia, R. R., Rowland, F. S., Wuebbles, D. J. (1986). On the depletion of Antarctic ozone. *Nature*, 321(6072), 755-758. [https://doi.org/10.1038/321755a0](https://doi.org/10.1038/321755a0)"
+    ]
   }
 ]

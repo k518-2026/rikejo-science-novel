@@ -1978,5 +1978,41 @@
     "url": "stories/ep160-zero-knowledge-proofs-cryptography-pedagogy-mini-teacher.html",
     "image": "assets/images/ep160-zero-knowledge-proofs-cryptography-pedagogy-mini-teacher.png",
     "char_count": 6042
+  },
+  {
+    "no": 166,
+    "work_id": "ep161-spectroscopy-metabolic-flux-biochemical-pathway-mystery",
+    "title": "代謝の迷宮と酵素の影――分光分析とメタボリック・フラックスによる細胞内「盗賊」の追跡",
+    "faculty": "生物情報科学・生化学",
+    "field": "情報学・AI",
+    "theme": "代謝フラックス解析（Metabolic Flux Analysis）と分光学的アプローチによる異常細胞挙動の特定",
+    "has_image": true,
+    "url": "stories/ep161-spectroscopy-metabolic-flux-biochemical-pathway-mystery.html",
+    "image": "assets/images/ep161-spectroscopy-metabolic-flux-biochemical-pathway-mystery.png",
+    "char_count": 6685
+  },
+  {
+    "no": 167,
+    "work_id": "ep162-persistent-homotopy-classification-topological-data-analysis-campus-battle",
+    "title": "幾何学の系譜――トポロジカルデータ解析(TDA)が描き出す、世界の「構造」への招待状",
+    "faculty": "数学・情報工学（トポロジカルデータ解析）",
+    "field": "数学・数理科学",
+    "theme": "高次元データの「形」を捉えるトポロジカルデータ解析(TDA)とホモトピー群の概念を用いた、複雑な系における構造抽出。",
+    "has_image": true,
+    "url": "stories/ep162-persistent-homotopy-classification-topological-data-analysis-campus-battle.html",
+    "image": "assets/images/ep162-persistent-homotopy-classification-topological-data-analysis-campus-battle.png",
+    "char_count": 6645
+  },
+  {
+    "no": 168,
+    "work_id": "ep163-active-matter-hydrodynamics-swarm-intelligence-rivalry",
+    "title": "揺らぎの共鳴：アクティブマターが紡ぐ群れの詩学 ――個の自由と秩序の境界線",
+    "faculty": "工学・物理学・情報科学（ロボティクス、流体動力学、分散型AI）",
+    "field": "情報学・AI",
+    "theme": "アクティブマター（Active Matter）と流体動力学の融合による群知能の制御。個別のエージェントの自律性と、集団としての秩序形成の相克。ライバルとの技術的対立から始まる共闘。",
+    "has_image": true,
+    "url": "stories/ep163-active-matter-hydrodynamics-swarm-intelligence-rivalry.html",
+    "image": "assets/images/ep163-active-matter-hydrodynamics-swarm-intelligence-rivalry.png",
+    "char_count": 7111
   }
 ]

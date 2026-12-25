@@ -1099,5 +1099,20 @@
       "Farman, J. C., Gardiner, B. G., Shanklin, J. D. (1985). Large losses of total ozone in Antarctica reveal seasonal ClOx/NOx interaction. *Nature*, 315(6016), 207-210. [https://doi.org/10.1038/315207a0](https://doi.org/10.1038/315207a0)",
       "Solomon, S., Garcia, R. R., Rowland, F. S., Wuebbles, D. J. (1986). On the depletion of Antarctic ozone. *Nature*, 321(6072), 755-758. [https://doi.org/10.1038/321755a0](https://doi.org/10.1038/321755a0)"
     ]
+  },
+  {
+    "work_id": "ep75-genetic-programming-symbolic-regression-evolution",
+    "episode_num": 75,
+    "faculty": "工学部・情報工学科 ／ 知能情報学・進化的知能計算研究室",
+    "theme": "木構造（構文木）で表現された数式やプログラムが、生物の交差・突然変異・自然淘汰を繰り返しながら自己改良する「遺伝的プログラミング（GP）」と、観測データから物理法則の数式を自動発見する「記号回帰」",
+    "episode_title": "数式が自ら進化する樹木――遺伝的プログラミングと記号回帰のアルゴリズム",
+    "posted_at": "2026-12-25T09:40:20.236296+09:00",
+    "file_path": "content/2026-10-20_ep75_genetic_programming_symbolic_regression_evolution.md",
+    "status": "publish",
+    "references": [
+      "Koza, J. (1994). Genetic programming as a means for programming computers by natural selection. *Statistics and Computing*, 4(2). [https://doi.org/10.1007/bf00175355](https://doi.org/10.1007/bf00175355)",
+      "Schmidt, M., Lipson, H. (2009). Distilling Free-Form Natural Laws from Experimental Data. *Science*, 324(5923), 81-85. [https://doi.org/10.1126/science.1165893](https://doi.org/10.1126/science.1165893)",
+      "Deb, K., Goldberg, D. E. (1993). Analyzing Deception in Trap Functions. *Foundations of Genetic Algorithms*, 93-108. [https://doi.org/10.1016/b978-0-08-094832-4.50012-x](https://doi.org/10.1016/b978-0-08-094832-4.50012-x)"
+    ]
   }
 ]

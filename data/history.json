@@ -1114,5 +1114,20 @@
       "Schmidt, M., Lipson, H. (2009). Distilling Free-Form Natural Laws from Experimental Data. *Science*, 324(5923), 81-85. [https://doi.org/10.1126/science.1165893](https://doi.org/10.1126/science.1165893)",
       "Deb, K., Goldberg, D. E. (1993). Analyzing Deception in Trap Functions. *Foundations of Genetic Algorithms*, 93-108. [https://doi.org/10.1016/b978-0-08-094832-4.50012-x](https://doi.org/10.1016/b978-0-08-094832-4.50012-x)"
     ]
+  },
+  {
+    "work_id": "ep76-superconductivity-josephson-junction-squid",
+    "episode_num": 76,
+    "faculty": "理学部・物理学科 ／ 低温量子物性・超伝導エレクトロニクス研究室",
+    "theme": "超伝導体間の極薄絶縁障壁をクーパー対が通り抜けるジョセフソン効果と、磁束の量子化を利用して地球磁場の100億分の1という極限の微小磁場を計測するSQUID（超伝導量子干渉計）",
+    "episode_title": "氷点下の円舞曲』〜100 億分の 1 を捉えた魔法の数式、そして次世代を照らす灯りへ〜",
+    "posted_at": "2026-12-26T09:31:30.901705+09:00",
+    "file_path": "content/2026-10-20_ep76_superconductivity_josephson_junction_squid.md",
+    "status": "publish",
+    "references": [
+      "Josephson, B. D. (1962). Possible new effects in superconductive tunnelling. *Physics Letters*, 1(7), 251-253. [https://doi.org/10.1016/0031-9163(62)91369-0](https://doi.org/10.1016/0031-9163(62)",
+      "Jaklevic, R. C., Lambe, J., Mercereau, J. E., Silver, A. H. (1965). Macroscopic Quantum Interference in Superconductors. *Physical Review*, 140(5A), A1628-A1637. [https://doi.org/10.1103/physrev.140.a1628](https://doi.org/10.1103/physrev.140.a1628)",
+      "Research Collaboration (2004). The SQUID Handbook. *Wiley*. [https://doi.org/10.1002/3527603646](https://doi.org/10.1002/3527603646)"
+    ]
   }
 ]

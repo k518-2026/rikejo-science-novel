@@ -1129,5 +1129,20 @@
       "Jaklevic, R. C., Lambe, J., Mercereau, J. E., Silver, A. H. (1965). Macroscopic Quantum Interference in Superconductors. *Physical Review*, 140(5A), A1628-A1637. [https://doi.org/10.1103/physrev.140.a1628](https://doi.org/10.1103/physrev.140.a1628)",
       "Research Collaboration (2004). The SQUID Handbook. *Wiley*. [https://doi.org/10.1002/3527603646](https://doi.org/10.1002/3527603646)"
     ]
+  },
+  {
+    "work_id": "ep77-single-cell-rna-seq-droplet-cell-atlas",
+    "episode_num": 77,
+    "faculty": "理学部・生物情報学科 ／ ゲノムダイナミクス・単一細胞トランスクリプトミクス研究室",
+    "theme": "油中水滴（液滴マイクロフルイディクス）と細胞バーコード技術によって数万個の細胞の遺伝子発現を1細胞ごとに同時解析するシングルセルRNA-seqと、全身の細胞の多様性を解き明かすヒューマン・セル・アトラス",
+    "episode_title": "微小な雫が仕分ける一細胞の設計図――シングルセル RNA-seq と生命情報学の詩",
+    "posted_at": "2026-12-27T08:59:26.346846+09:00",
+    "file_path": "content/2026-10-20_ep77_single_cell_rna_seq_droplet_cell_atlas.md",
+    "status": "publish",
+    "references": [
+      "Tang, F., Barbacioru, C., Wang, Y., Nordman, E., Lee, C., Xu, N., et al. (2009). mRNA-Seq whole-transcriptome analysis of a single cell. *Nature Methods*, 6(5), 377-382. [https://doi.org/10.1038/nmeth.1315](https://doi.org/10.1038/nmeth.1315)",
+      "Macosko, E. Z., Basu, A., Satija, R., Nemesh, J., Shekhar, K., Goldman, M., et al. (2015). Highly Parallel Genome-wide Expression Profiling of Individual Cells Using Nanoliter Droplets. *Cell*, 161(5), 1202-1214. [https://doi.org/10.1016/j.cell.2015.05.002](https://doi.org/10.1016/j.cell.2015.05.002)",
+      "Klein, A. M., Mazutis, L., Akartuna, I., Tallapragada, N., Veres, A., Li, V., et al. (2015). Droplet Barcoding for Single-Cell Transcriptomics Applied to Embryonic Stem Cells. *Cell*, 161(5), 1187-1201. [https://doi.org/10.1016/j.cell.2015.04.044](https://doi.org/10.1016/j.cell.2015.04.044)"
+    ]
   }
 ]

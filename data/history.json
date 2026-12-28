@@ -1144,5 +1144,20 @@
       "Macosko, E. Z., Basu, A., Satija, R., Nemesh, J., Shekhar, K., Goldman, M., et al. (2015). Highly Parallel Genome-wide Expression Profiling of Individual Cells Using Nanoliter Droplets. *Cell*, 161(5), 1202-1214. [https://doi.org/10.1016/j.cell.2015.05.002](https://doi.org/10.1016/j.cell.2015.05.002)",
       "Klein, A. M., Mazutis, L., Akartuna, I., Tallapragada, N., Veres, A., Li, V., et al. (2015). Droplet Barcoding for Single-Cell Transcriptomics Applied to Embryonic Stem Cells. *Cell*, 161(5), 1187-1201. [https://doi.org/10.1016/j.cell.2015.04.044](https://doi.org/10.1016/j.cell.2015.04.044)"
     ]
+  },
+  {
+    "work_id": "ep78-pseudorandom-functions-ggm-tree-cryptography",
+    "episode_num": 78,
+    "faculty": "理学部・数学科 ／ 情報数理・計算論的セキュリティ研究室",
+    "theme": "一方向性関数の存在を仮定して、多項式時間アルゴリズムでは真のランダム関数と見分けがつかない「擬似ランダム関数（PRF）」を二分木構造のビット伸長カスケードによって厳密に構築するGGM（Goldreich-Goldwasser-Micali）構成法",
+    "episode_title": "予測不能な樹木が生む暗号の迷宮――擬似ランダム関数（GGM木）と計算論的暗号の数学",
+    "posted_at": "2026-12-28T09:13:13.944003+09:00",
+    "file_path": "content/2026-10-20_ep78_pseudorandom_functions_ggm_tree_cryptography.md",
+    "status": "publish",
+    "references": [
+      "Goldreich, O., Goldwasser, S., Micali, S. (1986). How to construct random functions. *Journal of the ACM*, 33(4), 792-807. [https://doi.org/10.1145/6490.6503](https://doi.org/10.1145/6490.6503)",
+      "Luby, M., Rackoff, C. (1988). How to Construct Pseudorandom Permutations from Pseudorandom Functions. *SIAM Journal on Computing*, 17(2), 373-386. [https://doi.org/10.1137/0217022](https://doi.org/10.1137/0217022)",
+      "HÅstad, J., Impagliazzo, R., Levin, L. A., Luby, M. (1999). A Pseudorandom Generator from any One-way Function. *SIAM Journal on Computing*, 28(4), 1364-1396. [https://doi.org/10.1137/s0097539793244708](https://doi.org/10.1137/s0097539793244708)"
+    ]
   }
 ]

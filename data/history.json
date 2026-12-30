@@ -1174,5 +1174,20 @@
       "Schurig, D., Mock, J. J., Justice, B. J., Cummer, S. A., Pendry, J. B., Starr, A. F., et al. (2006). Metamaterial Electromagnetic Cloak at Microwave Frequencies. *Science*, 314(5801), 977-980. [https://doi.org/10.1126/science.1133628](https://doi.org/10.1126/science.1133628)",
       "Leonhardt, U. (2006). Optical Conformal Mapping. *Science*, 312(5781), 1777-1780. [https://doi.org/10.1126/science.1126493](https://doi.org/10.1126/science.1126493)"
     ]
+  },
+  {
+    "work_id": "ep80-ribozyme-rna-world-origin-of-life",
+    "episode_num": 80,
+    "faculty": "理学部・生物化学科 ／ 生体超分子構造・分子進化学研究室",
+    "theme": "酵素タンパク質の手を借りずに自らリン酸エステル結合を切断・再結合する触媒能を持つRNA分子「リボザイム（自己スプライシングRNA）」の発見と、生命誕生の初期に遺伝情報の保持と化学反応の触媒の双方をRNAが担っていたとする「RNAワールド仮説」",
+    "episode_title": "酵素の帽子を脱いだ核酸――リボザイムが紡ぐ太古のリズム",
+    "posted_at": "2026-12-30T10:33:30.885439+09:00",
+    "file_path": "content/2026-10-21_ep80_ribozyme_rna_world_origin_of_life.md",
+    "status": "publish",
+    "references": [
+      "Kruger, K., Grabowski, P. J., Zaug, A. J., Sands, J., Gottschling, D. E., Cech, T. R. (1982). Self-splicing RNA: Autoexcision and autocyclization of the ribosomal RNA intervening sequence of tetrahymena. *Cell*, 31(1), 147-157. [https://doi.org/10.1016/0092-8674(82)90414-7](https://doi.org/10.1016/0092-8674(82)",
+      "Guerrier-Takada, C., Gardiner, K., Marsh, T., Pace, N., Altman, S. (1983). The RNA moiety of ribonuclease P is the catalytic subunit of the enzyme. *Cell*, 35(3), 849-857. [https://doi.org/10.1016/0092-8674(83)90117-4](https://doi.org/10.1016/0092-8674(83)",
+      "Gilbert, W. (1986). Origin of life: The RNA world. *Nature*, 319(6055), 618-618. [https://doi.org/10.1038/319618a0](https://doi.org/10.1038/319618a0)"
+    ]
   }
 ]

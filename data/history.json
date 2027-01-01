@@ -1204,5 +1204,20 @@
       "Cao, H., Zhu, X. (2006). A Complete Proof of the Poincaré and Geometrization Conjectures - application of the Hamilton-Perelman theory of the Ricci flow. *Asian Journal of Mathematics*, 10(2), 165-492. [https://doi.org/10.4310/ajm.2006.v10.n2.a2](https://doi.org/10.4310/ajm.2006.v10.n2.a2)",
       "Kleiner, B., Lott, J. (2008). Notes on Perelman’s papers. *Geometry &amp; Topology*, 12(5), 2587-2855. [https://doi.org/10.2140/gt.2008.12.2587](https://doi.org/10.2140/gt.2008.12.2587)"
     ]
+  },
+  {
+    "work_id": "ep82-quantum-hall-effect-topology-metrology",
+    "episode_num": 82,
+    "faculty": "理学部・物理学科 ／ 固体量子物性・低温ナノ物理研究室",
+    "theme": "強磁場・極低温の二次元電子ガスにおいて、ホール伝導率が物質の不純物や形状によらずプランク定数hと電気素量eのみで決まる整数値（h/e²の整数分の1）として階段状に厳密に量子化される整数量子ホール効果と、トポロジー不変量（チャーン数）による数理的証明",
+    "episode_title": "二次元の電子が刻む不変の階段――量子ホール効果とトポロジカル抵抗標準",
+    "posted_at": "2027-01-01T10:37:25.017715+09:00",
+    "file_path": "content/2026-10-21_ep82_quantum_hall_effect_topology_metrology.md",
+    "status": "publish",
+    "references": [
+      "Klitzing, K. v., Dorda, G., Pepper, M. (1980). New Method for High-Accuracy Determination of the Fine-Structure Constant Based on Quantized Hall Resistance. *Physical Review Letters*, 45(6), 494-497. [https://doi.org/10.1103/physrevlett.45.494](https://doi.org/10.1103/physrevlett.45.494)",
+      "Laughlin, R. B. (1981). Quantized Hall conductivity in two dimensions. *Physical Review B*, 23(10), 5632-5633. [https://doi.org/10.1103/physrevb.23.5632](https://doi.org/10.1103/physrevb.23.5632)",
+      "Thouless, D. J., Kohmoto, M., Nightingale, M. P., den Nijs, M. (1982). Quantized Hall Conductance in a Two-Dimensional Periodic Potential. *Physical Review Letters*, 49(6), 405-408. [https://doi.org/10.1103/physrevlett.49.405](https://doi.org/10.1103/physrevlett.49.405)"
+    ]
   }
 ]

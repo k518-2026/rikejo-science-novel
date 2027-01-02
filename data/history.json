@@ -1219,5 +1219,20 @@
       "Laughlin, R. B. (1981). Quantized Hall conductivity in two dimensions. *Physical Review B*, 23(10), 5632-5633. [https://doi.org/10.1103/physrevb.23.5632](https://doi.org/10.1103/physrevb.23.5632)",
       "Thouless, D. J., Kohmoto, M., Nightingale, M. P., den Nijs, M. (1982). Quantized Hall Conductance in a Two-Dimensional Periodic Potential. *Physical Review Letters*, 49(6), 405-408. [https://doi.org/10.1103/physrevlett.49.405](https://doi.org/10.1103/physrevlett.49.405)"
     ]
+  },
+  {
+    "work_id": "ep83-convolutional-neural-networks-visual-cortex-ai",
+    "episode_num": 83,
+    "faculty": "情報理工学部・知能情報学科 ／ 視覚情報処理・深層学習数理研究室",
+    "theme": "哺乳類の視覚皮質における受容野（単純細胞と複雑細胞）の知見から着想を得て、空間の並進不変性を利用した畳み込み層とプーリング層を重ねることで画像の特徴を階層的に抽出する畳み込みニューラルネットワーク（CNN）の数理",
+    "episode_title": "視覚を織り込む幾何学のレンズ──畳み込みニューラルネットワークが解き明かす「猫の目」の世界",
+    "posted_at": "2027-01-02T10:36:21.188811+09:00",
+    "file_path": "content/2026-10-21_ep83_convolutional_neural_networks_visual_cortex_ai.md",
+    "status": "publish",
+    "references": [
+      "Hubel, D. H., Wiesel, T. N. (1962). Receptive fields, binocular interaction and functional architecture in the cat's visual cortex. *The Journal of Physiology*, 160(1), 106-154. [https://doi.org/10.1113/jphysiol.1962.sp006837](https://doi.org/10.1113/jphysiol.1962.sp006837)",
+      "Fukushima, K. (1980). Neocognitron: A self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position. *Biological Cybernetics*, 36(4), 193-202. [https://doi.org/10.1007/bf00344251](https://doi.org/10.1007/bf00344251)",
+      "Lecun, Y., Bottou, L., Bengio, Y., Haffner, P. (1998). Gradient-based learning applied to document recognition. *Proceedings of the IEEE*, 86(11), 2278-2324. [https://doi.org/10.1109/5.726791](https://doi.org/10.1109/5.726791)"
+    ]
   }
 ]
